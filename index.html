@@ -1,0 +1,2229 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VALOXY Services - Votre partenaire en énergie solaire</title>
+    <meta name="description" content="VALOXY Services est spécialisé dans les solutions solaires : panneaux solaires, onduleurs, batteries, accessoires et installation au Maroc.">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/style.css">
+
+    <style>
+        :root{
+            --primary-color: #075ca7;
+            --primary-dark: #043b6c;
+            --primary-light: #0d74cf;
+            --secondary-color: #fff5df;
+            --text-color: #1d2b3a;
+            --white: #ffffff;
+            --accent-color: #f8ab1a;
+            --border-soft: #dce8f4;
+            --surface-soft: #f6fafd;
+            --shadow: 0 14px 34px rgba(7, 92, 167, 0.14);
+            --radius: 18px;
+        }
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text-color);
+            background:
+                radial-gradient(circle at top left, rgba(248, 171, 26, 0.12), transparent 24%),
+                linear-gradient(180deg, #fbfdff 0%, #f4f9fd 100%);
+        }
+
+        img{
+            max-width: 100%;
+            display: block;
+        }
+
+        a{
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container{
+            width: min(1200px, 92%);
+            margin: auto;
+        }
+
+        .section--medium{
+            padding: 60px 0;
+        }
+
+        .overlay{}
+
+        .header__area{
+            background: rgba(255, 255, 255, 0.96);
+            box-shadow: 0 10px 28px rgba(7, 92, 167, 0.08);
+            backdrop-filter: blur(14px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header__area--top,
+        .header__area--bottom{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 8px 0;
+        }
+
+        .header__area--top{
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+            align-items: center;
+        }
+
+        .links{
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .links a{
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .links a:hover{
+            color: var(--accent-color);
+        }
+
+        .logo{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex: 1;
+            justify-self: center;
+        }
+
+        .logo__link{
+            background: transparent;
+            box-shadow: none;
+            border: none;
+        }
+
+        .logo img{
+            width: 180px;
+            max-width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .actions{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .panier--btn{
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(180deg, #fffaf0 0%, #ffe8b6 100%);
+            border: 1px solid rgba(248, 171, 26, 0.28);
+            transition: 0.3s;
+        }
+
+        .panier--btn:hover{
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(248, 171, 26, 0.2);
+        }
+
+        .category__btn{
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+            color: #fff;
+            padding: 12px 18px;
+            border-radius: 12px;
+            font-weight: 700;
+            box-shadow: 0 12px 24px rgba(7, 92, 167, 0.2);
+        }
+
+        .search{
+            flex: 1;
+        }
+
+        .search form{
+            display: flex;
+            align-items: center;
+            background: #fff;
+            border: 1px solid var(--border-soft);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(7, 92, 167, 0.06);
+        }
+
+        .search input{
+            flex: 1;
+            border: none;
+            outline: none;
+            padding: 14px 16px;
+            background: transparent;
+            font-size: 15px;
+        }
+
+        .search button{
+            border: none;
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+            color: white;
+            padding: 14px 18px;
+            cursor: pointer;
+        }
+
+        .sidebar{}
+
+        .hero__section{
+            padding: 24px 0 10px;
+        }
+
+        .swiper-hero .swiper-slide img{
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+            border-radius: 22px;
+            box-shadow: 0 18px 34px rgba(7, 92, 167, 0.12);
+        }
+
+        .category__area--scroll{
+            padding: 25px 0 10px;
+        }
+
+        .category__area--scroll .item{
+            background: #fff;
+            border: 1px solid var(--border-soft);
+            border-radius: var(--radius);
+            padding: 16px;
+            text-align: center;
+            box-shadow: 0 10px 24px rgba(7, 92, 167, 0.06);
+            transition: 0.3s;
+            min-height: 150px;
+        }
+
+        .category__area--scroll .item:hover{
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .category__area--scroll .item a{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+            font-weight: 700;
+            color: var(--text-color);
+        }
+
+        .category__area--scroll .item img{
+            width: 100px;
+            height: 80px;
+            object-fit: contain;
+            border-radius: 12px;
+            background: #fff;
+        }
+
+        .category__area--scroll .item span{
+            display: block;
+            font-size: 14px;
+            line-height: 1.35;
+        }
+
+        .heading__primary{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 28px;
+            gap: 20px;
+        }
+
+        .heading__primary h2{
+            font-size: 32px;
+            color: var(--primary-dark);
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .heading__primary h2::after{
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 88px;
+            height: 4px;
+            border-radius: 999px;
+            background: linear-gradient(90deg, var(--accent-color), rgba(248, 171, 26, 0.2));
+        }
+
+        .products__area{
+            background: linear-gradient(to bottom, #f7fbff, #eef5fb);
+        }
+
+        .products__area--item{
+            background: #fff;
+            border-radius: 22px;
+            overflow: hidden;
+            border: 1px solid var(--border-soft);
+            box-shadow: 0 14px 28px rgba(7, 92, 167, 0.08);
+            transition: 0.3s;
+            height: 100%;
+        }
+
+        .products__area--item:hover{
+            transform: translateY(-6px);
+            box-shadow: var(--shadow);
+        }
+
+        .products__area--item .top{
+            position: relative;
+            padding: 15px;
+            background: linear-gradient(180deg, #f8fbff 0%, #eef5fb 100%);
+        }
+
+        .products__area--item .media img{
+            width: 100%;
+            height: 240px;
+            object-fit: contain;
+            border-radius: 18px;
+            background: #fff;
+        }
+
+        .float--actions{
+            position: absolute;
+            top: 25px;
+            right: 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .fronty--btn{
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn--height-40-40{
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+        }
+
+        .fronty--btn.primary{
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+            color: #fff;
+        }
+
+        .fronty--btn.second{
+            background: linear-gradient(135deg, var(--accent-color), #f39a00);
+            color: #fff;
+        }
+
+        .content{
+            padding: 20px;
+        }
+
+        .content h3{
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .content p{
+            color: #5d748a;
+            font-size: 14px;
+            line-height: 1.65;
+            margin: 0 0 10px;
+        }
+
+        .solution-picker{
+            padding: 54px 0 18px;
+            background: linear-gradient(180deg, #ffffff 0%, #f7fbff 100%);
+        }
+
+        .solution-grid{
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px;
+        }
+
+        .solution-card{
+            min-height: 360px;
+            position: relative;
+            overflow: hidden;
+            border-radius: 22px;
+            border: 1px solid var(--border-soft);
+            box-shadow: 0 18px 38px rgba(7, 92, 167, 0.12);
+            background: #0b1724;
+        }
+
+        .solution-card img{
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: .78;
+            transform: scale(1.02);
+        }
+
+        .solution-card::after{
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(4, 20, 36, 0.2) 0%, rgba(4, 20, 36, 0.86) 100%);
+        }
+
+        .solution-card__content{
+            position: relative;
+            z-index: 1;
+            min-height: 360px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 28px;
+            color: #fff;
+        }
+
+        .solution-card__tag{
+            width: fit-content;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 12px;
+            border-radius: 999px;
+            background: rgba(248, 171, 26, 0.18);
+            color: #ffe0a2;
+            font-size: 12px;
+            font-weight: 900;
+            margin-bottom: 14px;
+        }
+
+        .solution-card h3{
+            font-size: 30px;
+            line-height: 1.1;
+            margin-bottom: 10px;
+        }
+
+        .solution-card p{
+            max-width: 520px;
+            color: rgba(255, 255, 255, 0.82);
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+
+        .btn-main{
+            border: 0;
+            border-radius: 14px;
+            padding: 13px 18px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-weight: 900;
+            text-decoration: none;
+            cursor: pointer;
+            transition: .25s ease;
+        }
+
+        .btn-ink{
+            color: #fff;
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+            box-shadow: 0 14px 28px rgba(7, 92, 167, 0.22);
+        }
+
+        .btn-ink:hover{
+            color: #fff;
+            transform: translateY(-2px);
+        }
+
+        .wizard-modal .modal-content{
+            border: 0;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 28px 70px rgba(4, 20, 36, 0.24);
+        }
+
+        .wizard-modal .modal-header{
+            border: 0;
+            padding: 22px 24px 12px;
+        }
+
+        .wizard-modal .modal-body{
+            padding: 12px 24px 24px;
+        }
+
+        .wizard-progress{
+            height: 8px;
+            border-radius: 999px;
+            background: #edf3f8;
+            overflow: hidden;
+            margin: 4px 0 20px;
+        }
+
+        .wizard-progress span{
+            display: block;
+            height: 100%;
+            width: 0;
+            border-radius: inherit;
+            background: linear-gradient(90deg, var(--accent-color), var(--primary-light));
+            transition: width .25s ease;
+        }
+
+        .wizard-choice.is-selected{
+            border-color: rgba(248, 171, 26, .72) !important;
+            background: #fff8e8 !important;
+            box-shadow: 0 10px 24px rgba(248, 171, 26, .14);
+        }
+
+        .wizard-summary{
+            border: 1px solid var(--border-soft);
+            border-radius: 18px;
+            background: #f7fbff;
+            padding: 16px;
+            color: #36506b;
+            font-weight: 800;
+            line-height: 1.6;
+        }
+
+        .partners__area{
+            background: #fff;
+            padding: 60px 0;
+        }
+
+        .partners__grid{
+            display: grid;
+            grid-template-columns: repeat(5, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .partner-card{
+            min-height: 104px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 18px;
+            border: 1px solid var(--border-soft);
+            border-radius: 16px;
+            background: linear-gradient(180deg, #ffffff 0%, #f7fbff 100%);
+            box-shadow: 0 10px 22px rgba(7, 92, 167, 0.07);
+        }
+
+        .partner-card img{
+            max-width: 130px;
+            max-height: 58px;
+            object-fit: contain;
+            filter: saturate(0.95);
+        }
+
+        .content p{
+            color: #4f695e;
+            line-height: 1.6;
+            font-size: 15px;
+        }
+
+        .product-badge{
+            display: inline-block;
+            background: rgba(248, 171, 26, 0.14);
+            color: #925f00;
+            padding: 8px 14px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .new-photo-card__badges{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+
+        .new-photo-card__badges .product-badge{
+            margin-bottom: 0;
+        }
+
+        .product-badge--source{
+            background: rgba(7, 92, 167, 0.12);
+            color: #0b5fa8;
+        }
+
+        .partner-showcase{
+            background: linear-gradient(180deg, #ffffff 0%, #f4f9fd 100%);
+        }
+
+        .partner-showcase__intro{
+            max-width: 760px;
+            margin-bottom: 26px;
+            color: #5d748a;
+            line-height: 1.75;
+            font-size: 15px;
+        }
+
+        .partner-showcase__grid{
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .partner-spotlight-card{
+            background: #fff;
+            border: 1px solid var(--border-soft);
+            border-radius: 22px;
+            overflow: hidden;
+            box-shadow: 0 14px 28px rgba(7, 92, 167, 0.08);
+            transition: 0.3s;
+            height: 100%;
+        }
+
+        .partner-spotlight-card:hover{
+            transform: translateY(-6px);
+            box-shadow: var(--shadow);
+        }
+
+        .partner-spotlight-card__media{
+            display: block;
+            padding: 16px;
+            background: linear-gradient(180deg, #f8fbff 0%, #eef5fb 100%);
+        }
+
+        .partner-spotlight-card__media img{
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            border-radius: 18px;
+            background: #fff;
+        }
+
+        .partner-spotlight-card__content{
+            padding: 20px;
+        }
+
+        .partner-spotlight-card__content h3{
+            font-size: 20px;
+            color: var(--primary-dark);
+            margin-bottom: 10px;
+        }
+
+        .partner-spotlight-card__content p{
+            color: #5d748a;
+            line-height: 1.7;
+            margin: 0 0 16px;
+        }
+
+        .partner-spotlight-card__link{
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--primary-color);
+            font-weight: 800;
+        }
+
+        .partner-spotlight-card__link:hover{
+            color: var(--accent-color);
+        }
+
+        .new-photo-section{
+            background: linear-gradient(180deg, #ffffff 0%, #f4f9fd 100%);
+        }
+
+        .new-photo-section__intro{
+            max-width: 820px;
+            margin-bottom: 26px;
+            color: #5d748a;
+            line-height: 1.75;
+            font-size: 15px;
+        }
+
+        .new-photo-section__count{
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 14px;
+            border-radius: 999px;
+            background: #ffffff;
+            border: 1px solid var(--border-soft);
+            color: var(--primary-dark);
+            font-size: 13px;
+            font-weight: 800;
+            box-shadow: 0 8px 18px rgba(7, 92, 167, 0.08);
+        }
+
+        .new-photo-gallery{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 20px;
+        }
+
+        .mixed-product-grid{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 22px;
+        }
+
+        .new-photo-card{
+            background: #fff;
+            border: 1px solid var(--border-soft);
+            border-radius: 22px;
+            overflow: hidden;
+            box-shadow: 0 14px 28px rgba(7, 92, 167, 0.08);
+            transition: 0.3s;
+            height: 100%;
+        }
+
+        .new-photo-card:hover{
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .new-photo-card__link{
+            display: block;
+            color: inherit;
+            height: 100%;
+        }
+
+        .new-photo-card__link:hover{
+            color: inherit;
+        }
+
+        .new-photo-card__media{
+            padding: 16px;
+            background: linear-gradient(180deg, #f8fbff 0%, #eef5fb 100%);
+        }
+
+        .new-photo-card__media img{
+            width: 100%;
+            height: 220px;
+            object-fit: contain;
+            background: #fff;
+            border-radius: 18px;
+        }
+
+        .new-photo-card__content{
+            padding: 18px 20px 22px;
+        }
+
+        .new-photo-card__content h3{
+            font-size: 16px;
+            line-height: 1.45;
+            margin-bottom: 8px;
+            color: var(--primary-dark);
+        }
+
+        .new-photo-card__content p{
+            color: #5a6f84;
+            line-height: 1.6;
+            font-size: 14px;
+            margin: 0;
+        }
+
+        .solar-feature{
+            margin-top: 40px;
+            background: linear-gradient(135deg, #064781, #0b67b8);
+            color: white;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 20px 38px rgba(7, 92, 167, 0.2);
+        }
+
+        .solar-feature__grid{
+            display: grid;
+            grid-template-columns: 1.1fr 1fr;
+            align-items: center;
+            gap: 30px;
+            padding: 35px;
+        }
+
+        .solar-feature__content h2{
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .solar-feature__content p{
+            line-height: 1.8;
+            margin-bottom: 20px;
+            color: rgba(255,255,255,0.92);
+        }
+
+        .solar-feature__content ul{
+            margin-bottom: 24px;
+            padding-left: 18px;
+        }
+
+        .solar-feature__content ul li{
+            margin-bottom: 10px;
+        }
+
+        .solar-feature__buttons{
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .solar-feature__buttons a{
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 18px;
+            border-radius: 12px;
+            font-weight: 700;
+        }
+
+        .btn-light{
+            background: #fff;
+            color: var(--primary-dark);
+        }
+
+        .btn-outline{
+            border: 1px solid rgba(255,255,255,0.6);
+            color: #fff;
+        }
+
+        .inverter-gallery{
+            padding: 10px 0 30px;
+        }
+
+        .inverter-card{
+            background: #fff;
+            border: 1px solid var(--border-soft);
+            border-radius: 22px;
+            overflow: hidden;
+            box-shadow: 0 14px 28px rgba(7, 92, 167, 0.08);
+            height: 100%;
+        }
+
+        .inverter-card .media{
+            padding: 18px;
+            background: linear-gradient(180deg, #f8fbff 0%, #eef5fb 100%);
+        }
+
+        .inverter-card .media img{
+            width: 100%;
+            height: 240px;
+            object-fit: contain;
+            background: #fff;
+            border-radius: 18px;
+        }
+
+        .inverter-card .content{
+            padding: 18px 20px 22px;
+        }
+
+        .inverter-card h3{
+            font-size: 18px;
+            margin-bottom: 8px;
+            color: var(--primary-dark);
+        }
+
+        .inverter-card p{
+            color: #5a6f84;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        .price,
+        .totalprice{
+            display: block !important;
+        }
+
+        .discount{
+            display: inline-flex !important;
+        }
+
+        .solar-feature__image img{
+            width: 100%;
+            height: 340px;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+
+        .footer-space{
+            height: 50px;
+        }
+
+        @media (max-width: 991px){
+            .header__area--top,
+            .header__area--bottom{
+                flex-wrap: wrap;
+            }
+
+            .header__area--top{
+                grid-template-columns: minmax(0, 1fr) auto;
+            }
+
+            .links{
+                display: none;
+            }
+
+            .logo{
+                width: auto;
+                justify-self: start;
+                justify-content: flex-start;
+            }
+
+            .logo img{
+                width: 150px;
+            }
+
+            .actions{
+                justify-self: end;
+            }
+
+            .swiper-hero .swiper-slide img{
+                height: 320px;
+            }
+
+            .solar-feature__grid{
+                grid-template-columns: 1fr;
+            }
+
+            .solar-feature__content h2{
+                font-size: 30px;
+            }
+
+            .partner-showcase__grid{
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .new-photo-gallery{
+                grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+            }
+        }
+
+        @media (max-width: 768px){
+            .header__area--top{
+                justify-content: space-between;
+            }
+
+            .header__area--bottom{
+                flex-direction: column;
+                align-items: stretch;
+                padding: 6px 0 2px;
+                gap: 10px;
+            }
+
+            .category{
+                width: 100%;
+            }
+
+            .category__group{
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                width: 100%;
+                gap: 8px;
+            }
+
+            .category__btn{
+                width: 100%;
+                justify-content: center;
+                min-height: 44px;
+                padding: 10px 12px;
+                font-size: 13px;
+                text-align: center;
+            }
+
+            .search{
+                width: 100%;
+            }
+
+            .search form{
+                margin: 0;
+            }
+
+            .logo img{
+                width: 128px;
+            }
+
+            .swiper-hero .swiper-slide img{
+                height: 250px;
+            }
+
+            .heading__primary h2{
+                font-size: 26px;
+            }
+
+            .products__area--item .media img{
+                height: 210px;
+            }
+
+            .partners__grid{
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .solution-grid{
+                grid-template-columns: 1fr;
+            }
+
+            .solution-card,
+            .solution-card__content{
+                min-height: 320px;
+            }
+
+            .solar-feature__content h2{
+                font-size: 26px;
+            }
+
+            .inverter-card .media img{
+                height: 210px;
+            }
+
+            .partner-showcase__grid{
+                grid-template-columns: 1fr;
+            }
+
+            .partner-spotlight-card__media img{
+                height: 210px;
+            }
+
+            .new-photo-card__media img{
+                height: 180px;
+            }
+        }
+
+        @media (max-width: 480px){
+            .container{
+                width: 94%;
+            }
+
+            .logo img{
+                width: 118px;
+            }
+
+            .panier--btn{
+                width: 36px;
+                height: 36px;
+            }
+
+            .category__group{
+                grid-template-columns: 1fr;
+            }
+
+            .heading__primary h2{
+                font-size: 22px;
+            }
+
+            .content h3{
+                font-size: 18px;
+            }
+
+            .price h4{
+                font-size: 20px;
+            }
+
+            .solution-card__content{
+                padding: 22px;
+            }
+
+            .solution-card h3{
+                font-size: 24px;
+            }
+
+            .solar-feature__grid{
+                padding: 22px;
+            }
+
+            .solar-feature__image img{
+                height: 240px;
+            }
+
+            .partner-spotlight-card__content{
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay" data-overlay></div>
+
+    <header class="header__area">
+        <div class="container">
+            <div class="header__area--top">
+                <div class="links">
+                    <a href="#products">Produits</a>
+                    <a href="#devis">Devis</a>
+                    <a href="#partners">Partenaires</a>
+                    <a href="products.html">Catalogue</a>
+                </div>
+
+                <div class="logo">
+                    <a href="index.html" class="logo__link">
+                        <img src="assets/images/logo.png" alt="VALOXY Services">
+                    </a>
+                </div>
+
+                <div class="actions">
+                    <a href="#" class="panier--btn --mobile" id="toggle_search">
+                        <svg class="search_icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M14.83 16.27C13.27 17.52 11.29 18.27 9.13 18.27C4.09 18.27 0 14.18 0 9.13C0 4.09 4.09 0 9.13 0C14.18 0 18.27 4.09 18.27 9.13C18.27 11.29 17.52 13.27 16.27 14.83L20 18.56L18.56 20L14.83 16.27ZM16.24 9.13C16.24 13.06 13.06 16.24 9.13 16.24C5.21 16.24 2.03 13.06 2.03 9.13C2.03 5.21 5.21 2.03 9.13 2.03C13.06 2.03 16.24 5.21 16.24 9.13Z" fill="#075ca7"/>
+                        </svg>
+                    </a>
+
+                    <a href="#" class="panier--btn" id="button_panier" data-drawer-open="cart">
+                        <svg width="41" height="41" viewBox="0 0 41 41" fill="none">
+                            <path d="M32.434 9.378L27.568 4.513A5.158 5.158 0 0023.923 3h-10.9a5.158 5.158 0 00-5.545 1.513L4.513 9.378A5.158 5.158 0 003 13.023V28.789a5.158 5.158 0 005.158 5.158H28.789a5.158 5.158 0 005.158-5.158V13.023a5.158 5.158 0 00-1.513-3.645zM11.8 6.937a1.805 1.805 0 011.221-.5h10.9a1.805 1.805 0 011.221.5l2.94 2.94H8.863zM28.789 30.508H8.158a1.719 1.719 0 01-1.719-1.719V13.316h24.07V28.789a1.719 1.719 0 01-1.719 1.719z" transform="translate(2.345 1.903)" fill="#075ca7"/>
+                            <path d="M20.035 11a1.719 1.719 0 00-1.719 1.719 3.439 3.439 0 11-6.877 0 1.719 1.719 0 00-3.439 0 6.877 6.877 0 1013.754 0 1.719 1.719 0 00-1.719-1.719z" transform="translate(5.941 7.657)" fill="#075ca7"/>
+                        </svg>
+                        <span class="count d-none" id="my-cart-badge">0</span>
+                    </a>
+
+                    <a href="#" class="panier--btn drawer--btn --mobile" data-drawer-open="menu">
+                        <svg class="theme-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <rect y="6" width="20" height="2" fill="#f8ab1a"></rect>
+                            <rect y="12" width="20" height="2" fill="#f8ab1a"></rect>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="header__area--bottom">
+                <div class="category">
+                    <div class="category__group">
+                        <a href="#" class="category__btn category__btn--menu" data-drawer-open="menu">
+                            <span class="menu-lines" aria-hidden="true">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </span>
+                            <span>Toutes les catégories</span>
+                        </a>
+                        <a href="products.html" class="category__btn">
+                            <i class="ri-grid-fill"></i>
+                            <span>Voir les produits</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="search">
+                    <form action="#" id="searchForm">
+                        <input type="text" placeholder="Panneau solaire, Onduleur, Batterie..." name="search">
+                        <button type="submit"><i class="ri-arrow-right-line ri-2x"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="sidebar sidebar--menu" data-drawer="menu" aria-label="Menu mobile">
+        <div class="drawer-top">
+            <h2>Menu</h2>
+            <button class="drawer-close" type="button" data-drawer-close aria-label="Fermer le menu">
+                <i class="ri-close-line"></i>
+            </button>
+        </div>
+        <div class="drawer-content">
+            <div class="drawer-section">
+                <div class="drawer-nav">
+                    <a class="drawer-link" href="#products"><i class="ri-store-2-line"></i><span>Produits</span></a>
+                    <a class="drawer-link" href="products.html"><i class="ri-solar-panel-line"></i><span>Panneaux solaires</span></a>
+                    <a class="drawer-link" href="#devis"><i class="ri-customer-service-2-line"></i><span>Devis</span></a>
+                    <a class="drawer-link" href="#partners"><i class="ri-handshake-line"></i><span>Partenaires</span></a>
+                </div>
+            </div>
+            <div class="drawer-section">
+                <h3>Catégories</h3>
+                <div class="drawer-category-list">
+                    <a class="drawer-category-link" href="products.html?category=panneaux#products-grid"><img src="assets/images/panneaux-solaires_mADAqe3DKJ6SHWXnMNVn_panneaux solaires.webp" alt=""><span>Panneaux solaires</span></a>
+                    <a class="drawer-category-link" href="products.html?category=onduleurs#products-grid"><img src="assets/images/onduleur-hybride-must-pro-52kva_pao0vxn9lxx7sZjB1Po9_GGHJ.png.png" alt=""><span>Onduleurs hybrides</span></a>
+                    <a class="drawer-category-link" href="products.html?category=ongrid#products-grid"><img src="assets/images/onduleur-on-grid_WeBY1GKtuupbp7VWabzt_Onduleur On-grid.webp" alt=""><span>Onduleurs On-Grid</span></a>
+                    <a class="drawer-category-link" href="products.html?category=regulateurs#products-grid"><img src="assets/images/regulateur-solaire_mMFiBMXK67GqejUe7cgp_Régulateur de charge.webp" alt=""><span>Régulateurs</span></a>
+                    <a class="drawer-category-link" href="products.html?category=variateurs#products-grid"><img src="assets/images/variateur-solaire_0lfyxAtj7BhJun1F4fLj_Variateur solaire.webp" alt=""><span>Variateurs solaires</span></a>
+                    <a class="drawer-category-link" href="products.html?category=batteries#products-grid"><img src="assets/images/batterie-solaire_totKyfr1jdMZoNTLQ2AY_batterie.webp" alt=""><span>Batteries & stockage</span></a>
+                    <a class="drawer-category-link" href="products.html?category=accessoires#products-grid"><img src="assets/images/cle-dongle-wifi-solax-power_i3SYOSooL8RucCjvxIM5_IMAGEE.png" alt=""><span>Accessoires</span></a>
+                    <a class="drawer-category-link" href="products.html?category=pompage#products-grid"><img src="assets/images/pompage_QMjriX6DQqOqTCEAe44L_Pompe.webp" alt=""><span>Pompage solaire</span></a>
+                    <a class="drawer-category-link" href="products.html?category=eclairage#products-grid"><img src="assets/images/eclairage-exterieur_Mulx7KauXwRvzKfL1IKZ_Éclairage solaire.webp" alt=""><span>Éclairage solaire</span></a>
+                    <a class="drawer-category-link" href="products.html?category=coffrets#products-grid"><img src="assets/images/coffret_fINPuT1klJvdCsZpC85c_Coffret.webp" alt=""><span>Coffrets & protections</span></a>
+                    <a class="drawer-category-link" href="products.html?category=stations#products-grid"><img src="assets/images/station-denergie-portable_hGdAAGKQAaP9EQKhIwWZ_Station d'energie.webp" alt=""><span>Stations d'énergie</span></a>
+                    <a class="drawer-category-link" href="products.html?category=cameras#products-grid"><img src="assets/images/camera-solaire_2ztigI0H3r8N1q8s0ccV_camera solaire.webp" alt=""><span>Caméras solaires</span></a>
+                </div>
+            </div>
+            <div class="drawer-section">
+                <h3>Suivez-nous</h3>
+                <div class="drawer-social">
+                    <a href="#"><i class="ri-facebook-line"></i></a>
+                    <a href="#"><i class="ri-instagram-line"></i></a>
+                    <a href="#"><i class="ri-linkedin-line"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <aside class="sidebar__right" data-drawer="cart" aria-label="Panier">
+        <div class="cart-top">
+            <h2>Panier</h2>
+            <button class="cart-close" type="button" data-drawer-close aria-label="Fermer le panier">
+                <i class="ri-close-line"></i>
+            </button>
+        </div>
+        <div class="cart-body">
+            <div class="cart-empty" data-cart-empty>
+                <i class="ri-shopping-cart-2-line"></i>
+                <p>Votre panier est vide pour le moment.</p>
+            </div>
+            <div class="cart-items" data-cart-items></div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-summary">
+                <span>Articles</span>
+                <span data-cart-total-count>0</span>
+            </div>
+            <button class="fronty-btn-block cart-checkout-btn" type="button" data-cart-checkout>Finaliser la demande</button>
+        </div>
+    </aside>
+
+    <aside class="sidebar__right" data-drawer="product" aria-label="Détail produit">
+        <div class="cart-top">
+            <h2>Détail produit</h2>
+            <button class="cart-close" type="button" data-drawer-close aria-label="Fermer le détail produit">
+                <i class="ri-close-line"></i>
+            </button>
+        </div>
+        <div class="cart-body">
+            <div class="product-detail" data-product-detail></div>
+        </div>
+    </aside>
+
+    <section class="hero__section container">
+        <div class="swiper-hero">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="assets/images/huaweiannonce1.jpg" alt="Promotion solaire Huawei"></div>
+                <div class="swiper-slide"><img src="assets/images/mustannonce1.jpg" alt="Promotion solaire Must 1"></div>
+                <div class="swiper-slide"><img src="assets/images/mustannonce2.jpg" alt="Promotion solaire Must 2"></div>
+                <div class="swiper-slide"><img src="assets/images/mustannonce3.jpg" alt="Promotion solaire Must 3"></div>
+                <div class="swiper-slide"><img src="assets/images/veichiannonce1.jpg" alt="Promotion solaire Veichi 1"></div>
+            </div>
+            <div class="swiper__arrows--inside">
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="service-strip">
+        <div class="container">
+            <div class="service-strip__grid">
+                <div class="service-strip__item">
+                    <i class="ri-truck-line"></i>
+                    <div><strong>Livraison partout au Maroc</strong><span>Expédition sur tout le territoire</span></div>
+                </div>
+                <div class="service-strip__item">
+                    <i class="ri-checkbox-circle-line"></i>
+                    <div><strong>Produits en stock</strong><span>Disponibilité rapide pour vos commandes</span></div>
+                </div>
+                <div class="service-strip__item">
+                    <i class="ri-customer-service-2-line"></i>
+                    <div><strong>Conseil VALOXY</strong><span>Accompagnement avant et après achat</span></div>
+                </div>
+                <div class="service-strip__item">
+                    <i class="ri-shield-check-line"></i>
+                    <div><strong>Qualité de service</strong><span>Fiabilité, réactivité et suivi sérieux</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="solution-picker" id="devis">
+        <div class="container">
+            <div class="heading__primary">
+                <h2>Votre projet solaire</h2>
+            </div>
+            <div class="solution-grid">
+                <article class="solution-card">
+                    <img src="assets/images/quartier.png" alt="Quartier résidentiel avec maisons">
+                    <div class="solution-card__content">
+                        <span class="solution-card__tag"><i class="ri-home-5-line"></i> Résidentiel</span>
+                        <h3>Maison, appartement ou villa</h3>
+                        <p>Choisissez votre logement, votre tranche de facture et recevez une recommandation adaptée par WhatsApp.</p>
+                        <button id="btnRésidentiel" class="btn-main btn-ink" type="button">
+                            <i class="ri-arrow-right-line"></i> Démarrer
+                        </button>
+                    </div>
+                </article>
+                <article class="solution-card">
+                    <img src="assets/images/usine.png" alt="Usine et bâtiment industriel">
+                    <div class="solution-card__content">
+                        <span class="solution-card__tag"><i class="ri-building-4-line"></i> Industriel</span>
+                        <h3>Usine, entrepôt ou projet pro</h3>
+                        <p>Indiquez votre ville, votre activité et votre facture mensuelle pour lancer une étude solaire professionnelle.</p>
+                        <button id="btnIndustriel" class="btn-main btn-ink" type="button">
+                            <i class="ri-arrow-right-line"></i> Lancer l'étude
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+        <div class="container">
+            <div class="heading__primary">
+                <h2>Votre projet solaire</h2>
+            </div>
+            <div class="solution-grid">
+                <article class="solution-card">
+                    <img src="assets/images/quartier.png" alt="Quartier résidentiel avec maisons">
+                    <div class="solution-card__content">
+                        <span class="solution-card__tag"><i class="ri-home-5-line"></i> Résidentiel</span>
+                        <h3>Maison, appartement ou villa</h3>
+                        <p>Choisissez votre logement, votre tranche de facture et recevez une recommandation adaptée par WhatsApp.</p>
+                        <button id="btnRésidentiel" class="btn-main btn-ink" type="button">
+                            <i class="ri-arrow-right-line"></i> Démarrer
+                        </button>
+                    </div>
+                </article>
+                <article class="solution-card">
+                    <img src="assets/images/usine.png" alt="Usine et bâtiment industriel">
+                    <div class="solution-card__content">
+                        <span class="solution-card__tag"><i class="ri-building-4-line"></i> Industriel</span>
+                        <h3>Usine, entrepôt ou projet pro</h3>
+                        <p>Indiquez votre ville, votre activité et votre facture mensuelle pour lancer une étude solaire professionnelle.</p>
+                        <button id="btnIndustriel" class="btn-main btn-ink" type="button">
+                            <i class="ri-arrow-right-line"></i> Lancer l'étude
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <div class="category__area--scroll">
+        <div class="container">
+            <div class="heading__primary">
+                <h2>Nos catégories</h2>
+            </div>
+
+            <div class="swiper-categories">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="item"><a href="products.html?category=panneaux#products-grid"><img src="assets/images/panneaux-solaires_mADAqe3DKJ6SHWXnMNVn_panneaux solaires.webp" alt="Panneaux solaires"><span>Panneaux solaires</span></a></div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="item"><a href="products.html?category=onduleurs#products-grid"><img src="assets/images/onduleur-hybride-must-pro-52kva_pao0vxn9lxx7sZjB1Po9_GGHJ.png.png" alt="Onduleur hybride"><span>Onduleur hybride</span></a></div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="item"><a href="products.html?category=ongrid#products-grid"><img src="assets/images/onduleur-on-grid_WeBY1GKtuupbp7VWabzt_Onduleur On-grid.webp" alt="Onduleur On-Grid"><span>Onduleur d'injection On-Grid</span></a></div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="item"><a href="products.html?category=regulateurs#products-grid"><img src="assets/images/regulateur-solaire_mMFiBMXK67GqejUe7cgp_Régulateur de charge.webp" alt="Régulateur"><span>Régulateur</span></a></div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="item"><a href="products.html?category=batteries#products-grid"><img src="assets/images/batterie-solaire_totKyfr1jdMZoNTLQ2AY_batterie.webp" alt="Batteries"><span>Batteries</span></a></div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="item"><a href="products.html?category=variateurs#products-grid"><img src="assets/images/variateur-solaire_0lfyxAtj7BhJun1F4fLj_Variateur solaire.webp" alt="Variateur"><span>Variateur</span></a></div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="item"><a href="products.html?category=coffrets#products-grid"><img src="assets/images/coffret_fINPuT1klJvdCsZpC85c_Coffret.webp" alt="Coffret"><span>Coffret</span></a></div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="item"><a href="products.html?category=pompage#products-grid"><img src="assets/images/pompage_QMjriX6DQqOqTCEAe44L_Pompe.webp" alt="Pompage solaire"><span>Pompage solaire</span></a></div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="item"><a href="products.html?category=eclairage#products-grid"><img src="assets/images/eclairage-exterieur_Mulx7KauXwRvzKfL1IKZ_Éclairage solaire.webp" alt="Éclairage solaire"><span>Éclairage solaire</span></a></div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="item"><a href="products.html?category=stations#products-grid"><img src="assets/images/station-denergie-portable_hGdAAGKQAaP9EQKhIwWZ_Station d'energie.webp" alt="Stations d'énergie"><span>Stations d'énergie</span></a></div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="item"><a href="products.html?category=cameras#products-grid"><img src="assets/images/camera-solaire_2ztigI0H3r8N1q8s0ccV_camera solaire.webp" alt="Caméras solaires"><span>Caméras solaires</span></a></div>
+                    </div>
+                </div>
+                <div class="swiper__arrows">
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="products__area section--medium" id="products">
+        <div class="container">
+            <div class="heading__primary">
+                <h2>Nos produits solaires</h2>
+            </div>
+
+            <div class="swiper-normal">
+                <div class="swiper-wrapper">
+
+                    <div class="swiper-slide">
+                        <div class="products__area--item">
+                            <div class="top">
+                                <a href="products.html" class="media">
+                                    <img src="assets/images/panneau-solaire-jinko-555w-tiger-neo-n-type_0KnNpggVw0tRjA9ArNHx_jinko 555 (1).png" alt="Panneau solaire Jinko Tiger Neo 555W">
+                                </a>
+                                <div class="float--actions">
+                                    <a href="products.html" class="fronty--btn primary btn--height-40-40"><i class="ri-search-line"></i></a>
+                                    <a href="#" class="fronty--btn second btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+                                </div>
+                            </div>
+                            <div class="content">
+                                <span class="product-badge">Top vente</span>
+                                <div class="price"><h4>À partir de 1 250 MAD</h4></div>
+                                <h3>Jinko Tiger Neo 555W</h3>
+                                <p>Panneau N-Type haute efficacité, adapté aux installations résidentielles, commerciales et professionnelles avec livraison partout au Maroc.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="products__area--item">
+                            <div class="top">
+                                <a href="#" class="media">
+                                    <img src="assets/images/onduleur-injection-sunrgow-on-grid_81xq7Ou652CjCiAEHsEu_IMAGE1-3 (28).png" alt="Onduleur d'injection Sungrow On-Grid">
+                                </a>
+                                <div class="float--actions">
+                                    <a href="#" class="fronty--btn primary btn--height-40-40"><i class="ri-search-line"></i></a>
+                                    <a href="#" class="fronty--btn second btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+                                </div>
+                            </div>
+                            <div class="content">
+                                <span class="product-badge">Nouveau</span>
+                                <div class="price"><h4>À partir de 6 400 MAD</h4></div>
+                                <h3>Onduleur d'Injection On-Grid</h3>
+                                <p>Conversion réseau performante pour injection solaire avec rendement élevé et usage résidentiel ou pro.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="products__area--item">
+                            <div class="top">
+                                <a href="#" class="media">
+                                    <img src="assets/images/batterie-solaire_totKyfr1jdMZoNTLQ2AY_batterie.webp" alt="Batterie solaire">
+                                </a>
+                                <div class="float--actions">
+                                    <a href="#" class="fronty--btn primary btn--height-40-40"><i class="ri-search-line"></i></a>
+                                    <a href="#" class="fronty--btn second btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+                                </div>
+                            </div>
+                            <div class="content">
+                                <span class="product-badge">Fiable</span>
+                                <div class="price"><h4>14 800 MAD</h4></div>
+                                <h3>Batterie Solaire</h3>
+                                <p>Solution de stockage pour améliorer l'autonomie de votre installation solaire, avec conseil VALOXY pour le bon dimensionnement.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="products__area--item" data-brand="deye" data-category="onduleurs">
+                            <div class="top">
+                                <a href="products.html?category=onduleurs#products-grid" class="media">
+                                    <img src="assets/images/new-products/deye-sun-12k-sg04lp3.webp" alt="Onduleur hybride Deye SUN 12K SG04LP3">
+                                </a>
+                                <div class="float--actions">
+                                    <a href="products.html?category=onduleurs#products-grid" class="fronty--btn primary btn--height-40-40"><i class="ri-search-line"></i></a>
+                                    <a href="#" class="fronty--btn second btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+                                </div>
+                            </div>
+                            <div class="content">
+                                <span class="product-badge">Nouveau</span>
+                                <div class="price"><h4>Prix sur demande</h4></div>
+                                <h3>Deye SUN 12K SG04LP3</h3>
+                                <p>Onduleur hybride triphasé 12KW pour villas, ateliers et installations professionnelles avec stockage.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="products__area--item" data-brand="solax" data-category="onduleurs">
+                            <div class="top">
+                                <a href="products.html?category=onduleurs#products-grid" class="media">
+                                    <img src="assets/images/new-products/solax-x1-lite-lv.webp" alt="Onduleur Solax X1 Lite LV">
+                                </a>
+                                <div class="float--actions">
+                                    <a href="products.html?category=onduleurs#products-grid" class="fronty--btn primary btn--height-40-40"><i class="ri-search-line"></i></a>
+                                    <a href="#" class="fronty--btn second btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+                                </div>
+                            </div>
+                            <div class="content">
+                                <span class="product-badge">Stockage</span>
+                                <div class="price"><h4>Prix sur demande</h4></div>
+                                <h3>Solax X1 Lite LV</h3>
+                                <p>Solution basse tension compacte pour installation résidentielle avec batterie et suivi intelligent.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="inverter-gallery">
+                <div class="heading__primary">
+                    <h2>Nouveaux onduleurs hybrides</h2>
+                </div>
+
+                <div class="swiper-inverters">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <article class="inverter-card">
+                                <div class="media">
+                                    <img src="assets/images/onduleur-hybride-must-pro-52kva_pao0vxn9lxx7sZjB1Po9_GGHJ.png.png" alt="Onduleur hybride Must Pro 5.2KVA">
+                                </div>
+                                <div class="content">
+                                    <span class="product-badge">MUST</span>
+                                    <h3>Onduleur Hybride MUST Pro 5.2KVA</h3>
+                                    <p>Modèle hybride compact pour installation résidentielle avec design moderne et bonne intégration batterie.</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="inverter-card">
+                                <div class="media">
+                                    <img src="assets/images/onduleur-hybride-must-vhm-3-5kva_Cuit4LXH2ByUX606OK78_IMAGE1-2 (32).png" alt="Onduleur hybride Must VHM 3.5KVA">
+                                </div>
+                                <div class="content">
+                                    <span class="product-badge">MUST</span>
+                                    <h3>Onduleur Hybride MUST VHM 3.5KVA</h3>
+                                    <p>Format mural pratique, idéal pour les solutions solaires maison avec gestion intelligente de l'énergie.</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="inverter-card">
+                                <div class="media">
+                                    <img src="assets/images/onduleur-hybride-must-vpm-1-2-3-5kw_Pqcfff6fO8PUSbniakLG_PO.png" alt="Onduleur hybride Must VPM 1 2 3.5KW">
+                                </div>
+                                <div class="content">
+                                    <span class="product-badge">MUST</span>
+                                    <h3>Onduleur Hybride MUST VPM</h3>
+                                    <p>Version polyvalente adaptée à plusieurs puissances pour petits et moyens systèmes photovoltaïques.</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="inverter-card">
+                                <div class="media">
+                                    <img src="assets/images/onduleur-hybride-must-12-24kva_mxAYQr2WVM2A37rDhy4W_IMMAG.png" alt="Onduleur hybride Must 12 24KVA">
+                                </div>
+                                <div class="content">
+                                    <span class="product-badge">MUST</span>
+                                    <h3>Onduleur Hybride MUST 12-24KVA</h3>
+                                    <p>Solution de plus grande capacité pour projets professionnels, villas et besoins énergétiques plus élevés.</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="inverter-card">
+                                <div class="media">
+                                    <img src="assets/images/onduleur-hybride-must-pv1800-prem-series-55kw_R1rZCntiPiXxYj7re8df_jinko 593.png" alt="Onduleur hybride Must PV1800 Prem 5.5KW">
+                                </div>
+                                <div class="content">
+                                    <span class="product-badge">MUST</span>
+                                    <h3>Onduleur Hybride MUST PV1800 Prem</h3>
+                                    <p>Modèle premium 5.5KW pensé pour une alimentation continue et une meilleure autonomie énergétique.</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="inverter-card">
+                                <div class="media">
+                                    <img src="assets/images/onduleur-sungrow-hybride-avec-batterie-lithium_WLlhKNOsf6uAg4Bsbt9X_VV.png" alt="Onduleur Sungrow hybride avec batterie lithium">
+                                </div>
+                                <div class="content">
+                                    <span class="product-badge">SUNGROW</span>
+                                    <h3>Sungrow Hybride Avec Batterie Lithium</h3>
+                                    <p>Ensemble hybride moderne associant onduleur et stockage pour une solution solaire complète et élégante.</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="inverter-card" data-brand="deye" data-category="onduleurs">
+                                <div class="media">
+                                    <img src="assets/images/new-products/deye-sun-12k-sg04lp3.webp" alt="Onduleur hybride Deye SUN 12K SG04LP3">
+                                </div>
+                                <div class="content">
+                                    <span class="product-badge">DEYE</span>
+                                    <h3>Deye SUN 12K SG04LP3</h3>
+                                    <p>Onduleur hybride triphasé 12KW pensé pour stockage, autoproduction et continuité de service.</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="inverter-card" data-brand="deye" data-category="onduleurs">
+                                <div class="media">
+                                    <img src="assets/images/new-products/deye-sun-3-6k-sg03lp1.webp" alt="Onduleur hybride Deye SUN 3.6K SG03LP1">
+                                </div>
+                                <div class="content">
+                                    <span class="product-badge">DEYE</span>
+                                    <h3>Deye SUN 3.6K SG03LP1</h3>
+                                    <p>Version monophasée 3.6KW on/off-grid idéale pour maison, villa et petit commerce.</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="inverter-card" data-brand="must" data-category="onduleurs">
+                                <div class="media">
+                                    <img src="assets/images/new-products/must-pv18-vpm.webp" alt="Onduleur hybride MUST PV18 VPM 2-3K">
+                                </div>
+                                <div class="content">
+                                    <span class="product-badge">MUST</span>
+                                    <h3>MUST PV18 VPM 2-3K</h3>
+                                    <p>Onduleur compact 2 à 3KW pour besoins résidentiels, secours énergétique et petits sites autonomes.</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="inverter-card" data-brand="must" data-category="onduleurs">
+                                <div class="media">
+                                    <img src="assets/images/new-products/must-ph1800-plus.webp" alt="Onduleur hybride MUST PH1800 Plus">
+                                </div>
+                                <div class="content">
+                                    <span class="product-badge">MUST</span>
+                                    <h3>MUST PH1800 Plus</h3>
+                                    <p>Série hybride 1KW à 5KW pour systèmes domestiques, bureaux et installations solaires compactes.</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="inverter-card" data-brand="solax" data-category="onduleurs">
+                                <div class="media">
+                                    <img src="assets/images/new-products/solax-x1-lite-lv.webp" alt="Onduleur Solax X1 Lite LV">
+                                </div>
+                                <div class="content">
+                                    <span class="product-badge">SOLAX</span>
+                                    <h3>Solax X1 Lite LV</h3>
+                                    <p>Modèle basse tension pour stockage résidentiel, design compact et intégration simple.</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="inverter-card" data-brand="deye" data-category="onduleurs">
+                                <div class="media">
+                                    <img src="assets/images/new-products/deye-20k.webp" alt="Onduleur hybride Deye 20K">
+                                </div>
+                                <div class="content">
+                                    <span class="product-badge">DEYE</span>
+                                    <h3>Deye 20K Hybride</h3>
+                                    <p>Format haute puissance pour projets plus exigeants avec gestion avancée de l'énergie solaire.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <div class="swiper__arrows">
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-button-next"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="inverter-gallery">
+                <div class="heading__primary">
+                    <h2>Nouveaux onduleurs d'injection On-Grid</h2>
+                </div>
+
+                <div class="swiper-inverters">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <article class="inverter-card">
+                                <div class="media">
+                                    <img src="assets/images/onduleur-on-grid-solax-x1-3k-5k-monophase_QZ8I7BDULwMUBJ32nkWG_IMAGE1 (37).png" alt="Onduleur On-Grid Solax X1">
+                                </div>
+                                <div class="content">
+                                    <span class="product-badge">SOLAX</span>
+                                    <h3>Onduleur On-Grid Solax X1 3K-5K</h3>
+                                    <p>Version monophasée pour maison et petite installation raccordée au réseau.</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="inverter-card">
+                                <div class="media">
+                                    <img src="assets/images/onduleur-injection-sunrgow-on-grid_81xq7Ou652CjCiAEHsEu_IMAGE1-3 (28).png" alt="Onduleur d'injection Sungrow On-Grid">
+                                </div>
+                                <div class="content">
+                                    <span class="product-badge">SUNGROW</span>
+                                    <h3>Onduleur d'Injection Sungrow On-Grid</h3>
+                                    <p>Modèle fiable pour injection réseau avec très bon rendement énergétique.</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="inverter-card">
+                                <div class="media">
+                                    <img src="assets/images/onduleur-injection-on-grid-solax-x3-triphase-5kw-8kw-10kw-15kw_39VbEm8P8A1PZEir5cEB_IMAGE1-2 (34).png" alt="Onduleur d'injection Solax X3 triphasé">
+                                </div>
+                                <div class="content">
+                                    <span class="product-badge">SOLAX</span>
+                                    <h3>Onduleur d'Injection Solax X3 Triphasé</h3>
+                                    <p>Solution triphasée 5KW à 15KW pour maison, commerce et projet professionnel.</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="inverter-card">
+                                <div class="media">
+                                    <img src="assets/images/onduleur-injection-invt-on-grid_uX626R5peppkYpfQOsna_IMAGE1 (39).png" alt="Onduleur d'injection INVT On-Grid">
+                                </div>
+                                <div class="content">
+                                    <span class="product-badge">INVT</span>
+                                    <h3>Onduleur d'Injection INVT On-Grid</h3>
+                                    <p>Onduleur réseau stable et adapté aux installations photovoltaïques modernes.</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="inverter-card">
+                                <div class="media">
+                                    <img src="assets/images/onduleur-dinjection-triphase-must-on-grid_7U8oevJswJ4j1MXORv3S_IMAGE1-1 (41).png" alt="Onduleur d'injection triphasé MUST On-Grid">
+                                </div>
+                                <div class="content">
+                                    <span class="product-badge">MUST</span>
+                                    <h3>Onduleur d'Injection MUST Triphasé</h3>
+                                    <p>Version triphasée conçue pour les besoins de puissance plus importants.</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="inverter-card">
+                                <div class="media">
+                                    <img src="assets/images/onduleur-dinjection-monophase-must-on-grid_WU9hc33UXxDOKsklrGGs_IMAGE1-1 (37).png" alt="Onduleur d'injection monophasé MUST On-Grid">
+                                </div>
+                                <div class="content">
+                                    <span class="product-badge">MUST</span>
+                                    <h3>Onduleur d'Injection MUST Monophasé</h3>
+                                    <p>Modèle compact et efficace pour installation raccordée au réseau en monophasé.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <div class="swiper__arrows">
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-button-next"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="solar-feature">
+                <div class="solar-feature__grid">
+                    <div class="solar-feature__content">
+                        <h2>Panneaux solaires pour particuliers et professionnels</h2>
+                        <p>
+                            VALOXY Services vous propose des panneaux solaires performants,
+                            fiables et adaptés à tous types de projets : maison, commerce,
+                            exploitation agricole et entreprise.
+                        </p>
+                        <ul>
+                            <li>Haute efficacité énergétique</li>
+                            <li>Excellente résistance aux conditions climatiques</li>
+                            <li>Installation sur mesure selon vos besoins</li>
+                            <li>Accompagnement technique et service professionnel</li>
+                        </ul>
+                        <div class="solar-feature__buttons">
+                            <a href="products.html" class="btn-light">Voir les produits</a>
+                            <a href="#devis" class="btn-outline">Demander un devis</a>
+                        </div>
+                    </div>
+                    <div class="solar-feature__image">
+                        <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80" alt="Installation de panneaux solaires">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="new-photo-section section--medium" id="new-photos">
+        <div class="container">
+            <div class="heading__primary">
+                <h2>Grille unifiee des produits VALOXY</h2>
+                <span class="new-photo-section__count" data-mixed-product-count>0 produit</span>
+            </div>
+            <p class="new-photo-section__intro">
+                Cette grille rassemble en un seul espace les produits VALOXY, les references exactes
+                importees depuis Special Energy et les libelles produits recuperes depuis Clean Energy.
+            </p>
+            <div class="mixed-product-grid" data-mixed-product-grid></div>
+        </div>
+    </section>
+
+    <section class="partners__area" id="partners">
+        <div class="container">
+            <div class="heading__primary">
+                <h2>Marques partenaires</h2>
+            </div>
+            <div class="partners__grid">
+                <div class="partner-card"><img src="assets/images/jinko-solar_fcbIf7ovcVjjmWWO3oI0_101215148_254245532673015_4595731159815553024_o.jpg" alt="Jinko Solar"></div>
+                <div class="partner-card"><img src="assets/images/canadian-solar_Mpp6z8IFhAaH1wliz9lR_logo-canadian-solar.jpg" alt="Canadian Solar"></div>
+                <div class="partner-card"><img src="assets/images/trina-solar_8hnMAvj30APb4ADM6e2y_Trina-solar-logo.jpg" alt="Trina Solar"></div>
+                <div class="partner-card"><img src="assets/images/ja-solar_pR5V2h3GjGh2rLCfHxV1_LOGO JA SOLAR.jpg" alt="JA Solar"></div>
+                <div class="partner-card"><img src="assets/images/1RQLYGAna7nNT4e0QWsQ_sungrow-logo.jpg" alt="Sungrow"></div>
+                <div class="partner-card"><img src="assets/images/djSw7fuQ7rhsIH3Z8A5e_Logo-solax.jpg" alt="Solax"></div>
+                <div class="partner-card"><img src="assets/images/bd1VqOpyHw4Kpw6TzQ59_LOGO-INVT.jpg" alt="INVT"></div>
+                <div class="partner-card"><img src="assets/images/must_sHJJrvCEPwAuuj4Zyvk1_MA03PSm0eI7nechndoh6_logo-must.jpeg" alt="MUST"></div>
+                <div class="partner-card"><img src="assets/images/onduleur-deye_kCt9m2OFXinOsR61WLwz_deye.webp" alt="Deye"></div>
+                <div class="partner-card"><img src="assets/images/OnqXBKi2J4I9XX40ZJD6_LOGO-HUAWEI-01.jpg" alt="Huawei"></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade wizard-modal" id="résidentielModal" tabindex="-1" aria-labelledby="résidentielModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <h2 class="modal-title fs-4 fw-bold" id="résidentielModalLabel">Solution solaire résidentielle</h2>
+                        <div class="text-muted fw-bold">Étape <span id="wizStepText">1/3</span></div>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="wizard-progress"><span id="wizBar"></span></div>
+
+                    <div id="step1" class="wiz-step">
+                        <div style="font-weight:900;font-size:18px;letter-spacing:-.3px;margin-bottom:8px;">
+                            Quel type de logement avez-vous ?
+                        </div>
+                        <div style="color:rgba(11,15,20,.66);font-weight:800;margin-bottom:14px;">
+                            Choisissez votre type de logement.
+                        </div>
+
+                        <div class="row g-2 mb-4">
+                            <div class="col-md-4">
+                                <button class="houseType wizard-choice btn w-100" data-house="Appartement"
+                                    style="border-radius:16px;border:1px solid rgba(11,15,20,.12);padding:14px;font-weight:900;background:#fff;">
+                                    Appartement
+                                </button>
+                            </div>
+                            <div class="col-md-4">
+                                <button class="houseType wizard-choice btn w-100" data-house="Villa"
+                                    style="border-radius:16px;border:1px solid rgba(11,15,20,.12);padding:14px;font-weight:900;background:#fff;">
+                                    Villa
+                                </button>
+                            </div>
+                            <div class="col-md-4">
+                                <button class="houseType wizard-choice btn w-100" data-house="Maison en quartier"
+                                    style="border-radius:16px;border:1px solid rgba(11,15,20,.12);padding:14px;font-weight:900;background:#fff;">
+                                    Maison en quartier
+                                </button>
+                            </div>
+                        </div>
+
+                        <div style="font-weight:900;font-size:18px;letter-spacing:-.3px;margin-bottom:8px;">
+                            Combien payez-vous la facture d'électricité ?
+                        </div>
+                        <div style="color:rgba(11,15,20,.66);font-weight:800;margin-bottom:14px;">
+                            Choisis une tranche approximative.
+                        </div>
+
+                        <div class="row g-2">
+                            <div class="col-md-3">
+                                <button class="wopt wizard-choice btn w-100" data-bill="500 à 1000 DH"
+                                    style="border-radius:16px;border:1px solid rgba(11,15,20,.12);padding:14px;font-weight:900;background:#fff;">
+                                    500 → 1000
+                                </button>
+                            </div>
+                            <div class="col-md-3">
+                                <button class="wopt wizard-choice btn w-100" data-bill="1000 à 2000 DH"
+                                    style="border-radius:16px;border:1px solid rgba(11,15,20,.12);padding:14px;font-weight:900;background:#fff;">
+                                    1000 → 2000
+                                </button>
+                            </div>
+                            <div class="col-md-3">
+                                <button class="wopt wizard-choice btn w-100" data-bill="2000 à 4000 DH"
+                                    style="border-radius:16px;border:1px solid rgba(11,15,20,.12);padding:14px;font-weight:900;background:#fff;">
+                                    2000 → 4000
+                                </button>
+                            </div>
+                            <div class="col-md-3">
+                                <button class="wopt wizard-choice btn w-100" data-bill="Plus de 4000 DH"
+                                    style="border-radius:16px;border:1px solid rgba(11,15,20,.12);padding:14px;font-weight:900;background:#fff;">
+                                    + 4000
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="step2" class="wiz-step" style="display:none;">
+                        <div style="font-weight:900;font-size:18px;letter-spacing:-.3px;margin-bottom:8px;">
+                            Quel objectif d'économie voulez-vous ?
+                        </div>
+                        <div style="color:rgba(11,15,20,.66);font-weight:800;margin-bottom:14px;">
+                            Choisissez l'objectif qui correspond à votre besoin.
+                        </div>
+                        <div class="row g-2">
+                            <div class="col-md-4">
+                                <button class="wopt2 wizard-choice btn w-100" data-save="Réduire ma facture"
+                                    style="border-radius:16px;border:1px solid rgba(11,15,20,.12);padding:14px;font-weight:900;background:#fff;">Réduire ma facture</button>
+                            </div>
+                            <div class="col-md-4">
+                                <button class="wopt2 wizard-choice btn w-100" data-save="Autonomie avec batterie"
+                                    style="border-radius:16px;border:1px solid rgba(11,15,20,.12);padding:14px;font-weight:900;background:#fff;">Autonomie avec batterie</button>
+                            </div>
+                            <div class="col-md-4">
+                                <button class="wopt2 wizard-choice btn w-100" data-save="Solution complète"
+                                    style="border-radius:16px;border:1px solid rgba(11,15,20,.12);padding:14px;font-weight:900;background:#fff;">Solution complète</button>
+                            </div>
+                        </div>
+                        <button id="backTo1" class="btn btn-light mt-4" type="button">Retour</button>
+                    </div>
+
+                    <div id="step3" class="wiz-step" style="display:none;">
+                        <div style="font-weight:900;font-size:18px;letter-spacing:-.3px;margin-bottom:12px;">
+                            Résumé de votre demande
+                        </div>
+                        <div id="summaryText" class="wizard-summary mb-3"></div>
+                        <div class="d-flex gap-2 flex-wrap">
+                            <a id="waSendBtn" class="btn-main btn-ink" href="#" target="_blank" rel="noopener">
+                                <i class="ri-whatsapp-line"></i> Envoyer sur WhatsApp
+                            </a>
+                            <button id="backTo2" class="btn btn-light" type="button">Retour</button>
+                            <button id="restartWiz" class="btn btn-outline-secondary" type="button">Recommencer</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade wizard-modal" id="industrielModal" tabindex="-1" aria-labelledby="industrielModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <h2 class="modal-title fs-4 fw-bold" id="industrielModalLabel">Solution solaire industrielle</h2>
+                        <div class="text-muted fw-bold">Étape <span id="indStepText">1/2</span></div>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="wizard-progress"><span id="indBar"></span></div>
+
+                    <div id="indStep1">
+                        <div style="font-weight:900;font-size:18px;letter-spacing:-.3px;margin-bottom:8px;">
+                            Informations du projet
+                        </div>
+                        <div style="color:rgba(11,15,20,.66);font-weight:800;margin-bottom:14px;">
+                            Remplis les champs et choisis la tranche de facture.
+                        </div>
+
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="mb-1">Ville</label>
+                                <input id="indVille" class="form-control" type="text" placeholder="Ex: Casablanca, Rabat...">
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="mb-1">Type d'activité</label>
+                                <select id="indActivité" class="form-select">
+                                    <option value="">Choisir...</option>
+                                    <option value="Usine">Usine</option>
+                                    <option value="Entrepôt">Entrepôt</option>
+                                    <option value="Projet commercial">Projet commercial</option>
+                                    <option value="Projet agricole">Projet agricole</option>
+                                    <option value="Autre">Autre</option>
+                                </select>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="mb-1">Choix de facture mensuelle</label>
+                                <div class="row g-2">
+                                    <div class="col-md-3">
+                                        <button type="button" class="indBill wizard-choice btn w-100" data-indbill="Moins de 5 000 DH"
+                                            style="border-radius:16px;border:1px solid rgba(11,15,20,.12);padding:14px;font-weight:900;background:#fff;">
+                                            - 5 000 DH
+                                        </button>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <button type="button" class="indBill wizard-choice btn w-100" data-indbill="5 000 à 10 000 DH"
+                                            style="border-radius:16px;border:1px solid rgba(11,15,20,.12);padding:14px;font-weight:900;background:#fff;">
+                                            5 000 → 10 000
+                                        </button>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <button type="button" class="indBill wizard-choice btn w-100" data-indbill="10 000 à 20 000 DH"
+                                            style="border-radius:16px;border:1px solid rgba(11,15,20,.12);padding:14px;font-weight:900;background:#fff;">
+                                            10 000 → 20 000
+                                        </button>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <button type="button" class="indBill wizard-choice btn w-100" data-indbill="Plus de 20 000 DH"
+                                            style="border-radius:16px;border:1px solid rgba(11,15,20,.12);padding:14px;font-weight:900;background:#fff;">
+                                            + 20 000
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="mb-1">Remarque (optionnel)</label>
+                                <textarea id="indNote" class="form-control" rows="3" placeholder="Ex: surface, puissance souhaitée, besoin batterie..."></textarea>
+                            </div>
+
+                            <div class="col-12 d-flex gap-2 flex-wrap">
+                                <button id="indNext" class="btn-main btn-ink" type="button">
+                                    <i class="ri-arrow-right-line"></i>Suivant
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="indStep2" style="display:none;">
+                        <div style="font-weight:900;font-size:18px;letter-spacing:-.3px;margin-bottom:12px;">
+                            Résumé de votre projet industriel
+                        </div>
+                        <div id="indSummary" class="wizard-summary mb-3"></div>
+                        <div class="d-flex gap-2 flex-wrap">
+                            <a id="indWaBtn" class="btn-main btn-ink" href="#" target="_blank" rel="noopener">
+                                <i class="ri-whatsapp-line"></i> Envoyer sur WhatsApp
+                            </a>
+                            <button id="indBack" class="btn btn-light" type="button">Retour</button>
+                            <button id="indRestart" class="btn btn-outline-secondary" type="button">Recommencer</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-space"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="assets/new-photos.js"></script>
+    <script src="assets/script.js"></script>
+    <script>
+        const WHATS_NUMBER = "+212674026548";
+
+        function markSelected(button, selector) {
+            document.querySelectorAll(selector).forEach((node) => node.classList.remove("is-selected"));
+            button.classList.add("is-selected");
+        }
+
+        document.addEventListener("DOMContentLoaded", () => {
+            if (typeof bootstrap === "undefined") return;
+
+            // ===================== RESIDENTIEL WIZARD =====================
+            let chosenHouse = "";
+            let chosenBill = "";
+            let chosenSave = "";
+
+            const btnRésidentiel = document.getElementById("btnRésidentiel");
+            const résidentielModalEl = document.getElementById("résidentielModal");
+            const résidentielModal = résidentielModalEl ? new bootstrap.Modal(résidentielModalEl) : null;
+
+            const step1 = document.getElementById("step1");
+            const step2 = document.getElementById("step2");
+            const step3 = document.getElementById("step3");
+
+            const wizBar = document.getElementById("wizBar");
+            const wizStepText = document.getElementById("wizStepText");
+
+            const summaryText = document.getElementById("summaryText");
+            const waSendBtn = document.getElementById("waSendBtn");
+
+            function setResStep(n) {
+                if (!step1 || !step2 || !step3 || !wizStepText || !wizBar) return;
+                step1.style.display = (n === 1) ? "" : "none";
+                step2.style.display = (n === 2) ? "" : "none";
+                step3.style.display = (n === 3) ? "" : "none";
+
+                wizStepText.textContent = `${n}/3`;
+                wizBar.style.width = (n === 1) ? "33%" : (n === 2) ? "66%" : "100%";
+            }
+
+            function buildResWhatsAppMessage() {
+                return `Bonjour VALOXY Services,
+Je suis intéressé par une solution solaire résidentielle.
+
+- Type de logement: ${chosenHouse}
+- Facture d'électricité: ${chosenBill}
+- Objectif économie: ${chosenSave}
+
+Merci de me proposer une solution adaptée.`;
+            }
+
+            function updateResFinal() {
+                const msg = buildResWhatsAppMessage();
+                if (summaryText) {
+                    summaryText.textContent = `Logement: ${chosenHouse} | Facture: ${chosenBill} | Économie: ${chosenSave}`;
+                }
+                if (waSendBtn) {
+                    waSendBtn.href = `https://wa.me/${WHATS_NUMBER}?text=${encodeURIComponent(msg)}`;
+                }
+            }
+
+            btnRésidentiel?.addEventListener("click", (event) => {
+                event.preventDefault();
+                chosenHouse = "";
+                chosenBill = "";
+                chosenSave = "";
+                document.querySelectorAll("#résidentielModal .wizard-choice").forEach((node) => node.classList.remove("is-selected"));
+                setResStep(1);
+                résidentielModal?.show();
+            });
+
+            document.querySelectorAll(".houseType").forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    chosenHouse = btn.getAttribute("data-house") || "";
+                    markSelected(btn, ".houseType");
+                });
+            });
+
+            document.querySelectorAll(".wopt").forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    chosenBill = btn.getAttribute("data-bill") || "";
+                    markSelected(btn, ".wopt");
+                    if (!chosenHouse) {
+                        window.alert("Choisissez d'abord le type de logement.");
+                        return;
+                    }
+                    setResStep(2);
+                });
+            });
+
+            document.querySelectorAll(".wopt2").forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    chosenSave = btn.getAttribute("data-save") || "";
+                    markSelected(btn, ".wopt2");
+                    updateResFinal();
+                    setResStep(3);
+                });
+            });
+
+            document.getElementById("backTo1")?.addEventListener("click", () => setResStep(1));
+            document.getElementById("backTo2")?.addEventListener("click", () => setResStep(2));
+
+            document.getElementById("restartWiz")?.addEventListener("click", () => {
+                chosenHouse = "";
+                chosenBill = "";
+                chosenSave = "";
+                document.querySelectorAll("#résidentielModal .wizard-choice").forEach((node) => node.classList.remove("is-selected"));
+                setResStep(1);
+            });
+
+            // ===================== INDUSTRIEL WIZARD =====================
+            let chosenIndBill = "";
+
+            const btnIndustriel = document.getElementById("btnIndustriel");
+            const btnIndustrielCard = document.getElementById("btnIndustrielCard");
+            const btnIndustrielCTA = document.getElementById("btnIndustrielCTA");
+
+            const industrielModalEl = document.getElementById("industrielModal");
+            const industrielModal = industrielModalEl ? new bootstrap.Modal(industrielModalEl) : null;
+
+            const indStep1 = document.getElementById("indStep1");
+            const indStep2 = document.getElementById("indStep2");
+            const indBar = document.getElementById("indBar");
+            const indStepText = document.getElementById("indStepText");
+
+            const indVille = document.getElementById("indVille");
+            const indActivité = document.getElementById("indActivité");
+            const indNote = document.getElementById("indNote");
+
+            const indNext = document.getElementById("indNext");
+            const indBack = document.getElementById("indBack");
+            const indRestart = document.getElementById("indRestart");
+
+            const indSummary = document.getElementById("indSummary");
+            const indWaBtn = document.getElementById("indWaBtn");
+
+            function setIndStep(n) {
+                if (!indStep1 || !indStep2 || !indStepText || !indBar) return;
+                indStep1.style.display = (n === 1) ? "" : "none";
+                indStep2.style.display = (n === 2) ? "" : "none";
+                indStepText.textContent = `${n}/2`;
+                indBar.style.width = (n === 1) ? "50%" : "100%";
+            }
+
+            document.querySelectorAll(".indBill").forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    chosenIndBill = btn.getAttribute("data-indbill") || "";
+                    markSelected(btn, ".indBill");
+                });
+            });
+
+            function buildIndWhatsAppMessage() {
+                const ville = (indVille?.value || "").trim() || "-";
+                const act = (indActivité?.value || "").trim() || "-";
+                const note = (indNote?.value || "").trim();
+
+                return `Bonjour VALOXY Services,
+Je suis intéressé par une solution solaire industrielle.
+
+- Ville: ${ville}
+- Type d'activité: ${act}
+- Facture mensuelle: ${chosenIndBill || "-"}${note ? `\n- Remarque: ${note}` : ""}
+
+Je vais envoyer la facture d'électricité des 6 derniers mois dans cette conversation WhatsApp.
+Merci.`;
+            }
+
+            function updateIndFinal() {
+                const ville = (indVille?.value || "").trim() || "-";
+                const act = (indActivité?.value || "").trim() || "-";
+                if (indSummary) {
+                    indSummary.textContent = `Ville: ${ville} | Activité: ${act} | Facture: ${chosenIndBill || "-"}`;
+                }
+                if (indWaBtn) {
+                    indWaBtn.href = `https://wa.me/${WHATS_NUMBER}?text=${encodeURIComponent(buildIndWhatsAppMessage())}`;
+                }
+            }
+
+            function openIndModal(event) {
+                if (event) event.preventDefault();
+                setIndStep(1);
+                industrielModal?.show();
+            }
+
+            btnIndustriel?.addEventListener("click", openIndModal);
+            btnIndustrielCard?.addEventListener("click", openIndModal);
+            btnIndustrielCTA?.addEventListener("click", openIndModal);
+
+            indNext?.addEventListener("click", () => {
+                updateIndFinal();
+                setIndStep(2);
+            });
+
+            indBack?.addEventListener("click", () => setIndStep(1));
+
+            indRestart?.addEventListener("click", () => {
+                if (indVille) indVille.value = "";
+                if (indActivité) indActivité.value = "";
+                if (indNote) indNote.value = "";
+                chosenIndBill = "";
+                document.querySelectorAll("#industrielModal .wizard-choice").forEach((node) => node.classList.remove("is-selected"));
+                setIndStep(1);
+            });
+
+            setResStep(1);
+            setIndStep(1);
+        });
+    </script>
+</body>
+</html>
+
+
+
+
+
+

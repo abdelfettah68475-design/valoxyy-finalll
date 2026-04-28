@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="en-US" class="html_stretched responsive av-preloader-disabled av-default-lightbox  html_header_top html_logo_left html_main_nav_header html_menu_right html_slim html_header_sticky html_header_shrinking_disabled html_header_transparency html_header_with_border html_mobile_menu_tablet html_header_searchicon html_content_align_center html_header_unstick_top html_header_stretch_disabled html_minimal_header html_minimal_header_shadow html_elegant-blog html_modern-blog html_av-overlay-side html_av-overlay-side-classic html_av-submenu-noclone html_entry_id_206 html_cart_at_menu av-no-preview html_text_menu_active ">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="index, follow" />
+    <!-- mobile setting -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+	<meta name="google-site-verification" content="ce6q6E_q-yD7uljGSTIrDpNBMIX5ZFlqOTEyomjFtwY" />
+    <!-- Scripts/CSS and wp_head hook -->
+    <title>Cleanergy Maroc : Founisseur de solutions solaires photovoltaique</title>
+    <!-- google webfont font replacement -->
+    <link rel="stylesheet" href="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/css/font-awesome.min.css">
+<!--     <link rel="stylesheet" href="https://ineeed.ma/assets/css/bootstrap.min.css.map"> -->
+    <link rel="stylesheet" href="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/css/style">
+    <link rel="stylesheet" href="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/css/owl.carousel.css">
+    <link rel="icon" href="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/icon-solar.png" type="image/png">
+    <!-- To speed up the rendering and to display the site as fast as possible to the user we include some styles and scripts for above the fold content inline -->
+	 <!-- popup image -->
+    <style>
+		span.ploi a {
+    color: #fff !important;
+}
+		span.ploi {
+    display: flex;
+    color: #fff;
+}
+		/* Button 2: Gradient Wave */
+.btn-wave {
+	margin-top: 28px;
+    margin-left: 18px;
+  position: relative;
+  padding: 2px 41px!important;
+  font-size: 16px!important;
+  font-weight: 400!important;
+  font-family: "Outfit", sans-serif!important;
+  color: #fff!important;
+  background: linear-gradient(45deg, #ff6b6b, #ff8e53, #ffd93d);
+  border: none;
+  border-radius: 15px;
+  cursor: pointer!important;
+  overflow: hidden;
+  transition: transform 0.3s ease!important;
+}
+
+.btn-wave::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+  transition: left 0.5s ease;
+}
+
+.btn-wave:hover::before {
+  left: 100%;
+}
+
+.btn-wave:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(255, 107, 107, 0.4);
+}
+
+			/* pup */
+	.img-replace {
+  /* replace text with an image */
+  display: inline-block;
+  overflow: hidden;
+  text-indent: 100%; 
+  color: transparent;
+  white-space: nowrap;
+}
+.bts-popup {
+  position: fixed;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  visibility: hidden;
+  -webkit-transition: opacity 0.3s 0s, visibility 0s 0.3s;
+  -moz-transition: opacity 0.3s 0s, visibility 0s 0.3s;
+  transition: opacity 0.3s 0s, visibility 0s 0.3s;
+}
+.bts-popup.is-visible {
+  opacity: 10;
+	z-index: 9;
+  visibility: visible;
+  -webkit-transition: opacity 0.3s 0s, visibility 0s 0s;
+  -moz-transition: opacity 0.3s 0s, visibility 0s 0s;
+  transition: opacity 0.3s 0s, visibility 0s 0s;
+}
+
+.bts-popup-container {
+  position: relative;
+  width: 90%;
+  max-width: 58%;
+  margin: 4em auto;
+  
+  border-radius: none; 
+  text-align: center;
+  box-shadow: 0 0 2px rgba(0, 0, 0, 0.2);
+  -webkit-transform: translateY(-40px);
+  -moz-transform: translateY(-40px);
+  -ms-transform: translateY(-40px);
+  -o-transform: translateY(-40px);
+  transform: translateY(-40px);
+  /* Force Hardware Acceleration in WebKit */
+  -webkit-backface-visibility: hidden;
+  -webkit-transition-property: -webkit-transform;
+  -moz-transition-property: -moz-transform;
+  transition-property: transform;
+  -webkit-transition-duration: 0.3s;
+  -moz-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+}
+
+.bts-popup-container p {
+	color: white;
+  padding: 10px 40px;
+}
+.bts-popup-container .bts-popup-button {
+  padding: 5px 25px;
+  border: 2px solid white;
+	display: inline-block;
+  margin-bottom: 10px;
+}
+
+.bts-popup-container a {
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.bts-popup-container .bts-popup-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 30px;
+  height: 30px;
+}
+.bts-popup-container .bts-popup-close::before, .bts-popup-container .bts-popup-close::after {
+  content: '';
+  position: absolute;
+  top: 12px;
+  width: 16px;
+  height: 3px;
+  background-color: white;
+}
+.bts-popup-container .bts-popup-close::before {
+  -webkit-transform: rotate(45deg);
+  -moz-transform: rotate(45deg);
+  -ms-transform: rotate(45deg);
+  -o-transform: rotate(45deg);
+  transform: rotate(45deg);
+  left: 8px;
+}
+.bts-popup-container .bts-popup-close::after {
+  -webkit-transform: rotate(-45deg);
+  -moz-transform: rotate(-45deg);
+  -ms-transform: rotate(-45deg);
+  -o-transform: rotate(-45deg);
+  transform: rotate(-45deg);
+  right: 6px;
+  top: 13px;
+}
+.is-visible .bts-popup-container {
+  -webkit-transform: translateY(0);
+  -moz-transform: translateY(0);
+  -ms-transform: translateY(0);
+  -o-transform: translateY(0);
+  transform: translateY(0);
+}
+@media only screen and (min-width: 1170px) {
+  .bts-popup-container {
+    margin: 8em auto;
+  }
+}
+	</style>
+	<!-- end popup image -->
+    <script type="7cbdfb6dc6f84805da7f4bd7-text/javascript">
+        'use strict';
+        var avia_is_mobile = !1;
+        if (/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) && 'ontouchstart' in document.documentElement) {
+            avia_is_mobile = !0;
+            document.documentElement.className += ' avia_mobile '
+        } else {
+            document.documentElement.className += ' avia_desktop '
+        };
+        document.documentElement.className += ' js_active ';
+        (function() {
+            var e = ['-webkit-', '-moz-', '-ms-', ''],
+                n = '';
+            for (var t in e) {
+                if (e[t] + 'transform' in document.documentElement.style) {
+                    document.documentElement.className += ' avia_transform ';
+                    n = e[t] + 'transform'
+                };
+                if (e[t] + 'perspective' in document.documentElement.style) document.documentElement.className += ' avia_transform3d '
+            };
+            if (typeof document.getElementsByClassName == 'function' && typeof document.documentElement.getBoundingClientRect == 'function' && avia_is_mobile == !1) {
+                if (n && window.innerHeight > 0) {
+                    setTimeout(function() {
+                        var e = 0,
+                            o = {},
+                            a = 0,
+                            t = document.getElementsByClassName('av-parallax'),
+                            i = window.pageYOffset || document.documentElement.scrollTop;
+                        for (e = 0; e < t.length; e++) {
+                            t[e].style.top = '0px';
+                            o = t[e].getBoundingClientRect();
+                            a = Math.ceil((window.innerHeight + i - o.top) * 0.3);
+                            t[e].style[n] = 'translate(0px, ' + a + 'px)';
+                            t[e].style.top = 'auto';
+                            t[e].className += ' enabled-parallax '
+                        }
+                    }, 50)
+                }
+            }
+        })();
+    </script>
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-180447544-1" type="7cbdfb6dc6f84805da7f4bd7-text/javascript"></script>
+<script type="7cbdfb6dc6f84805da7f4bd7-text/javascript">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-180447544-1');
+</script>
+
+</head>
+<div>
+ 
+
+
+
+</div>
+<body data-rsssl=1 data-rsssl=1 id="top" class="home page-template-default page page-id-206  rtl_columns stretched lato open_sans" itemscope="itemscope" itemtype="https://schema.org/WebPage">
+    <div id='wrap_all'>
+    <header id='header' class='all_colors header_color light_bg_color av_header_top av_logo_left av_main_nav_header av_menu_right av_slim av_header_sticky av_header_shrinking_disabled av_header_stretch_disabled av_mobile_menu_tablet av_header_with_border av_header_searchicon av_header_unstick_top av_minimal_header av_minimal_header_shadow av_bottom_nav_disabled av_alternate_logo_active av_header_border_disabled'
+            role="banner" itemscope="itemscope" itemtype="https://schema.org/WPHeader">
+            <div id='header_main' class='container_wrap container_wrap_logo'>
+                <div class='container av-logo-container'>
+                    <div class='inner-container'>
+                        <span class='logo'><a href='https://cleanergymaroc.com/'><img height='100' width='300' src='https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/logo-blue.png' alt='Enfold 2017' />
+                     <span class='subtext'>
+<!--                         <img src='assets/img/logo-blue.png' class='alternate' alt='' title='' /> -->
+                  </span></a>
+                        </span>
+                        <nav class='main_menu' data-selectname='Select a page' role="navigation" itemscope="itemscope" itemtype="https://schema.org/SiteNavigationElement">
+                            <div class="avia-menu av-main-nav-wrap av_menu_icon_beside">
+                                <ul id="avia-menu" class="menu av-main-nav">
+                                    <li id="menu-item-3024" class="menu-item">
+                                        <a href="https://cleanergymaroc.com/">
+                                            <span class="avia-menu-text">Accueil</span>
+                                        </a>
+                                    </li>
+                                    <li id="menu-item-3025" class="menu-item">
+                                        <a href="https://cleanergymaroc.com/produit/">
+                                            <span class="avia-menu-text">Produits</span>
+                                        </a>
+                                    </li>
+                                    <li id="menu-item-3026" class="menu-item">
+                                        <a href="https://cleanergymaroc.com/solution/">
+                                            <span class="avia-menu-text">Solutions</span>
+                                        </a>
+                                    </li>
+                                    <li class="menu-item menu-item-has-children">
+                                        <a>
+                                            <span class="avia-menu-text">Services</span>
+                                        </a>
+                                        <ul class="sub-menu">
+                                            <li class="menu-item"><a href="https://cleanergymaroc.com/trouver-installateur/">Trouver installateur</a></li>
+                                            <li class="menu-item"><a href="https://cleanergymaroc.com/sav/">SAV</a></li>
+                                            <li class="menu-item"><a href="https://cleanergymaroc.com/support-technique/">Support technique</a></li>
+                                            <li class="menu-item"><a href="https://cleanergymaroc.com/coffret-sur-mesure/">Coffret sur mesure</a></li>
+                                            <li class="menu-item"><a href="https://cleanergymaroc.com/faq/">FAQ</a></li>
+                                        </ul>
+                                    </li>
+                                    <li id="menu-item-3027" class="menu-item">
+                                        <a href="https://cleanergymaroc.com/portfolio/">
+                                            <span class="avia-menu-text">Portfolio</span>
+                                        </a>
+                                    </li>
+                                    <li id="menu-item-3028" class="menu-item">
+                                        <a href="https://cleanergymaroc.com/blog/">
+                                            <span class="avia-menu-text">Blog</span>
+                                        </a>
+                                    </li>
+                                    <li id="menu-item-3029" class="menu-item menu-item-has-children">
+                                        <a>
+                                            <span class="avia-menu-text">Evenements</span>
+                                        </a>
+                                        <ul class="sub-menu">
+                                            <li class="menu-item"><a href="https://cleanergymaroc.com/training-center/">Training center</a></li>
+                                            <li class="menu-item"><a href="https://cleanergymaroc.com/calendrier/">Calendrier</a></li>
+                                        </ul>
+                                    </li>
+                                    <!-- <li id="menu-item-3030" class="menu-item">
+                                        <a href="https://cleanergymaroc.com/rse/">
+                                            <span class="avia-menu-text">RSE</span>
+                                        </a>
+                                    </li> -->
+                                    <li id="menu-item-3030" class="menu-item">
+                                        <a href="https://cleanergymaroc.com/contact/">
+                                            <span class="avia-menu-text">Contact</span>
+                                        </a>
+                                    </li>
+ 									<span class="ploi">
+									 <a href="https://shop.cleanergy.ma/" target="_blank" class="avia-menu-text btn-wave">Shop Pro</a>
+									</span>
+                                     
+                                    
+
+                                    <li class="av-burger-menu-main menu-item-avia-special av-small-burger-icon">
+                                        <a href="#">
+                                            <span class="av-hamburger av-hamburger--spin av-js-hamburger">
+                              <span class="av-hamburger-box">
+                              <span class="av-hamburger-inner"></span>
+                                            <strong>Menu</strong>
+                                            </span>
+                                            </span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+
+                        </nav>
+                    </div>
+                </div>
+                <!-- end container_wrap-->
+            </div>
+            <div class='header_bg'></div>
+            <!-- end header -->
+            
+        </header><!--popup-->
+<!-- <div class="bts-popup" role="alert">
+    <div class="bts-popup-container">
+      <img src="https://cleanergymaroc.com/wp-content/uploads/2021/11/annonce-site-web-1.jpg" alt="" width="80%" />
+		<iframe width="853" height="480" src="https://www.youtube.com/embed/p18yXD08vwE" title="Green Power Technologie Afrique &amp; Huawei FusionSolar x Cleanergy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      	
+        <a href="#0" class="bts-popup-close img-replace">Close</a>
+    </div>
+</div>  -->
+<!--end popup-->
+<div id='main' class='all_colors' data-scroll-offset='88'>
+    <div class="owl-carousel">
+        <div class="item">
+            <div class="bg-color">
+                <div class="text">
+                    <h2 class="text-bleu">Fournisseur de solutions solaires photovoltaïques</h2>
+                    <h4 class="text-bleu">Pompage solaire, On grid, Off grid</h4>
+                    <p class="text-black">Cleanergy accompagne et fournit à ses partenaires des solutions solaires photovoltaïques adaptées à leurs besoins.</p>
+                </div>
+            </div>
+            <img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/prdct3.jpg" />
+        </div>
+        <div class="item">
+            <img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/sld1v2.jpg" />
+            <div class="bg-color">
+                <div class="text">
+                    <h2 class="text-bleu">Gamme solaire photovoltaïque complète</h2>
+                    <h4 class="text-bleu">Panneaux solaires, structure de pose, onduleurs solaires, variateur de pompage solaire, accessoires </h4>
+                    <p class="text-black">Grâce à notre expertise terrain et large portfolio nous proposons à nos partenaires des solutions adéquates, testés et approuvées.</p>
+                </div>
+            </div>
+        </div>
+        <div class="item">
+            <div class="bg-color">
+                <div class="text">
+                    <h2 class="text-bleu">Formations et assistance technique</h2>
+                    <h4 class="text-bleu">Training center et support technique.</h4>
+                    <p class="text-black">Equipé d’un centre de formation spécialisé et d’une équipe d’ingénieurs qualifiés nous vous offrons des formations et un support technique personnalisé parce que chaque projet est unique.</p>
+                </div>
+            </div>
+            <img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/ilgslid.jpg" />
+        </div>
+    </div>
+        
+    <div id='intro' class='avia-section avia-section-default avia-no-border-styling avia-bg-style-scroll  avia-builder-el-23  el_after_av_layout_row  el_before_av_masonry_gallery container_wrap fullsize' style="background-image: url(https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/bg.png);background-attachment: fixed;background-position: center;background-repeat: no-repeat;background-size: cover; margin-top: -10px; ">
+
+        <div class='container'>
+            <div class="template-page content  av-content-full alpha units">
+                <div class="post-entry post-entry-type-page post-entry-206">
+                    <div class="entry-content-wrapper clearfix">
+                        <div style="height:50px" class="hr hr-invisible   avia-builder-el-24  el_before_av_heading  avia-builder-el-first "><span class="hr-inner "><span class="hr-inner-style"></span></span>
+                        </div>
+                        <div style="color:#000000;font-size:40px;" class="av-special-heading av-special-heading-h1 custom-color-heading blockquote modern-quote modern-centered  avia-builder-el-25  el_after_av_hr  el_before_av_hr   av-inherit-size ">
+                            <h1 class="av-special-heading-tag " itemprop="headline">Notre vision de l'energie solaire</h1>
+                            <div class="special-heading-border">
+                                <div class="special-heading-inner-border" style="border-color:#000000"></div>
+                            </div>
+                        </div>
+                        <div style=" margin-top:0px; margin-bottom:30px;" class="hr hr-custom hr-center hr-icon-no   avia-builder-el-26  el_after_av_heading  el_before_av_image_hotspot  avia-builder-el-last "><span class="hr-inner   inner-border-av-border-fat" style=" width:50px; border-color:#000000;"><span class="hr-inner-style"></span></span>
+                        </div>
+                        <div class="av-hotspot-image-container avia_animate_when_almost_visible   avia_animated_image avia_animate_when_almost_visible bottom-to-top av-hotspot-numbered av-mobile-fallback-active  av-permanent-tooltip  avia-builder-el-27  el_after_av_hr  el_before_av_hr  av-non-fullwidth-hotspot-image  avia_start_animation avia_start_delayed_animation">
+                            <div class="av-hotspot-container">
+                                <div class="av-hotspot-container-inner-cell">
+                                    <div class="av-hotspot-container-inner-wrap">
+                                        <a href="https://cleanergymaroc.com/solution/pv-diesel/">
+                                        <div class="av-image-hotspot av-perma-tooltip av-display-hotspot" data-avia-tooltip-position="top" data-avia-tooltip-alignment="centered" data-avia-tooltip-class="av-tt-large-width av-tt-pos-above av-tt-align-centered  av-mobile-fallback-active  av-permanent-tooltip-single  main_color av-tooltip-shadow av-tt-hotspot"
+                                            data-avia-tooltip="<p>PV - DIESEL</p>" style="top: 21.7%; left: 36.8%; ">
+                                            <div class="av-image-hotspot_inner" style=" ">1</div>
+                                            <div class="av-image-hotspot-pulse"></div>
+                                           
+                                        </div>
+                                        </a>
+                                        <a href="https://cleanergymaroc.com/solution/site-isole-hybride/">
+                                        <div class="av-image-hotspot av-perma-tooltip av-display-hotspot" data-avia-tooltip-position="top" data-avia-tooltip-alignment="centered" data-avia-tooltip-class="av-tt-large-width av-tt-pos-above av-tt-align-centered  av-mobile-fallback-active  av-permanent-tooltip-single  main_color av-tooltip-shadow av-tt-hotspot"
+                                            data-avia-tooltip="<p>HYBRIDE - SITES ISOLES</p>
+            " style="top: 48.6%; left: 73.3%; ">
+                                            <div class="av-image-hotspot_inner" style=" ">2</div>
+                                            <div class="av-image-hotspot-pulse"></div>
+                                            <div class="avia-tooltip avia-tt av-tt-large-width av-tt-pos-above av-tt-align-centered av-mobile-fallback-active av-permanent-tooltip-single main_color av-tooltip-shadow av-tt-hotspot" style="top: -48.6px; left: -113px; display: block; opacity: 1;">
+                                                <div class="inner_tooltip">
+                                                    <p>HYBRIDE - SITES ISOLES</p>
+                                                </div><span class="avia-arrow-wrap"><span class="avia-arrow"></span></span>
+                                            </div>
+                                        </div>
+                                        </a>
+                                        <a href="https://cleanergymaroc.com/solution/le-pompage-solaire/">
+                                        <div class="av-image-hotspot av-perma-tooltip av-display-hotspot" data-avia-tooltip-position="top" data-avia-tooltip-alignment="centered" data-avia-tooltip-class="av-tt-large-width av-tt-pos-above av-tt-align-centered  av-mobile-fallback-active  av-permanent-tooltip-single  main_color av-tooltip-shadow av-tt-hotspot"
+                                            data-avia-tooltip="<p>POMPAGE D’EAU</p>
+            " style="top: 61.1%; left: 40.1%; ">
+                                            <div class="av-image-hotspot_inner" style=" ">3</div>
+                                            <div class="av-image-hotspot-pulse"></div>
+                                            <div class="avia-tooltip avia-tt av-tt-large-width av-tt-pos-above av-tt-align-centered av-mobile-fallback-active av-permanent-tooltip-single main_color av-tooltip-shadow av-tt-hotspot" style="top: -48px; left: -113px; display: block; opacity: 1;">
+                                                <div class="inner_tooltip">
+                                                    <p>POMPAGE D’EAU</p>
+                                                </div><span class="avia-arrow-wrap"><span class="avia-arrow"></span></span>
+                                            </div>
+                                        </div>
+                                        </a>
+                                        <a href="https://cleanergymaroc.com/solution/autoconsommation-injection/">
+                                        <div class="av-image-hotspot av-perma-tooltip av-display-hotspot" data-avia-tooltip-position="top" data-avia-tooltip-alignment="centered" data-avia-tooltip-class="av-tt-large-width av-tt-pos-above av-tt-align-centered  av-mobile-fallback-active  av-permanent-tooltip-single  main_color av-tooltip-shadow av-tt-hotspot"
+                                            data-avia-tooltip="<p>RESIDENTIELS</p>
+            " style="top: 39.2%; left: 11.3%; ">
+                                            <div class="av-image-hotspot_inner" style=" ">4</div>
+                                            <div class="av-image-hotspot-pulse"></div>
+                                            <div class="avia-tooltip avia-tt av-tt-large-width av-tt-pos-above av-tt-align-centered av-mobile-fallback-active av-permanent-tooltip-single main_color av-tooltip-shadow av-tt-hotspot" style="top: -48px; left: -113px; display: block; opacity: 1;">
+                                                <div class="inner_tooltip">
+                                                    <p>RESIDENTIELS</p>
+                                                </div><span class="avia-arrow-wrap"><span class="avia-arrow"></span></span>
+                                            </div>
+                                        </div>
+                                        </a>
+                                        <img class="avia_image " src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/opy-1.png" alt="" title="" height="775" width="1500" itemprop="thumbnailUrl"></div>
+                                </div>
+                            </div>
+                            <div class="av-hotspot-fallback-tooltip">
+                                <div class="av-hotspot-fallback-tooltip-count">1
+                                    <div class="avia-arrow"></div>
+                                </div>
+                                <a href="https://cleanergymaroc.com/solution/pv-diesel/">
+                                    <div class="av-hotspot-fallback-tooltip-inner clearfix">
+                                        <p>PV - DISEL</p>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="av-hotspot-fallback-tooltip">
+                                <div class="av-hotspot-fallback-tooltip-count">2
+                                    <div class="avia-arrow"></div>
+                                </div>
+                                <a href="https://cleanergymaroc.com/solution/site-isole-hybride/">
+                                    <div class="av-hotspot-fallback-tooltip-inner clearfix">
+                                        <p>HYBRIDE - SITES ISOLES</p>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="av-hotspot-fallback-tooltip">
+                                <div class="av-hotspot-fallback-tooltip-count">3
+                                    <div class="avia-arrow"></div>
+                                </div>
+                                <a href="https://cleanergymaroc.com/solution/le-pompage-solaire/">
+                                    <div class="av-hotspot-fallback-tooltip-inner clearfix">
+                                        <p>POMPAGE D’EAU</p>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="av-hotspot-fallback-tooltip">
+                                <div class="av-hotspot-fallback-tooltip-count">4
+                                    <div class="avia-arrow"></div>
+                                </div>
+                                <a href="https://cleanergymaroc.com/solution/autoconsommation-injection/">
+                                    <div class="av-hotspot-fallback-tooltip-inner clearfix">
+                                        <p>RESIDENTIELS</p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div style="height:50px" class="hr hr-invisible   avia-builder-el-28  el_after_av_image_hotspot  el_before_av_one_half  avia-builder-el-first "><span class="hr-inner "><span class="hr-inner-style"></span></span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <!-- close content main div -->
+        </div>
+    </div>
+    <div class="container">
+        <div id='3-col-intro' class='av-layout-grid-container entry-content-wrapper main_color av-flex-cells    avia-builder-el-1  el_after_av_layerslider  el_before_av_layout_row  submenu-not-first container_wrap fullsize'>
+            <div class="flex_cell no_margin av_one_third  avia-builder-el-2  el_before_av_cell_one_third  avia-builder-el-first   " style='vertical-align:top; padding:43px 12px 43px 12px; '>
+                <div class='flex_cell_inner'>
+                    <article class="iconbox iconhome iconbox_left_content    avia-builder-el-3  avia-builder-el-no-sibling  av-icon-style-no-border" itemscope="itemscope" itemtype="https://schema.org/CreativeWork">
+                        <i class="icon-icon1 "></i>
+                        <div class="iconbox_content">
+                            <header class="entry-content-header">
+                                <h3 class='iconbox_content_title ' itemprop="headline">Produce your own clean energy</h3>
+                            </header>
+                            <div class='iconbox_content_container  ' itemprop="text">
+                                <p>Produisez votre propre énergie dès maintenant et devenez indépendant ou réduisez votre facture énergétique!</p>
+                                <p>Cleanergy vous accompagne et vous propose un installateur professionnel près de chez vous ici</p>
+                            </div>
+                        </div>
+                        <footer class="entry-footer"></footer>
+                    </article>
+                </div>
+            </div>
+            <div class="flex_cell no_margin av_one_third  avia-builder-el-4  el_after_av_cell_one_third  el_before_av_cell_one_third   " style='vertical-align:top; padding:43px 12px 43px 12px; '>
+                <div class='flex_cell_inner'>
+                    <article class="iconbox iconhome iconbox_left_content    avia-builder-el-5  avia-builder-el-no-sibling  av-icon-style-no-border" itemscope="itemscope" itemtype="https://schema.org/CreativeWork">
+                        <i class="icon-icon2"></i>
+                        <div class="iconbox_content">
+                            <header class="entry-content-header">
+                                <h3 class='iconbox_content_title ' itemprop="headline">Sélection des produits</h3>
+                            </header>
+                            <div class='iconbox_content_container  ' itemprop="text">
+                                <p>Parce que la qualité est importante pour nous, nos produits sont testés et sélectionnés parmis les plus grandes marques. Découvrez notre gamme de panneaux solaires, onduleurs de pompage, on grid et off grid Voir plus.</p>
+                            </div>
+                        </div>
+                        <footer class="entry-footer"></footer>
+                    </article>
+                </div>
+            </div>
+            <div class="flex_cell no_margin av_one_third  avia-builder-el-6  el_after_av_cell_one_third  avia-builder-el-last   " style='vertical-align:top; padding:43px 12px 43px 12px; '>
+                <div class='flex_cell_inner'>
+                    <article class="iconbox iconhome iconbox_left_content    avia-builder-el-7  avia-builder-el-no-sibling  av-icon-style-no-border" itemscope="itemscope" itemtype="https://schema.org/CreativeWork">
+                        <i class="icon-icon3"></i>
+                        <div class="iconbox_content">
+                            <header class="entry-content-header">
+                                <h3 class='iconbox_content_title ' itemprop="headline">Service sur mesure </h3>
+                            </header>
+                            <div class='iconbox_content_container  ' itemprop="text">
+                                <p>Contactez notre équipe technique pour dimensionner et trouver la meilleure solution solaire adaptée à votre besoin.</p>
+                                <p>Nous pouvons fabriquer vos coffrets de protection DC et AC sur mesure dans nos ateliers de câblage. (lien vers service)</p>
+                            </div>
+                        </div>
+                        <footer class="entry-footer"></footer>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id='best-rated' class='av-layout-grid-container entry-content-wrapper main_color av-flex-cells    avia-builder-el-8  el_after_av_layout_row  el_before_av_section  submenu-not-first container_wrap fullsize'>
+        <div class="container">
+            <div class="flex_cell no_margin av_one_half  avia-builder-el-9  el_before_av_cell_one_half  avia-builder-el-first   " style='vertical-align:middle; background-color:#f8f8f8; '>
+
+                <div class='flex_cell_inner'>
+                    <div class="flex_column av_one_full  av-animated-generic left-to-right  no_margin flex_column_div av-zero-column-padding first  avia-builder-el-10  avia-builder-el-no-sibling  " style='margin-top:0px; margin-bottom:0px; border-radius:0px; '>
+                        <div style='padding-bottom:20px; color:#000000;font-size:40px;' class='av-special-heading av-special-heading-h1 custom-color-heading blockquote modern-quote  avia-builder-el-11  el_before_av_hr  avia-builder-el-first   av-inherit-size '>
+                            <h1 class='av-special-heading-tag ' itemprop="headline">Notre engagement</h1>
+                            <div class='special-heading-border'>
+                                <div class='special-heading-inner-border' style='border-color:#000000'></div>
+                            </div>
+                        </div>
+                        <div style=' margin-top:30px; margin-bottom:30px;' class='hr hr-custom hr-left hr-icon-no   avia-builder-el-12  el_after_av_heading  el_before_av_textblock '><span class='hr-inner   inner-border-av-border-fat' style=' width:50px; border-color:#000000;'><span class='hr-inner-style'></span></span>
+                        </div>
+                        <section class="av_textblock_section">
+                            <div class='avia_textblock' itemprop="text">
+                                <p>Leader dans le domaine de l’énergie solaire photovoltaïque, cleanergy maroc fabrique et fournit à ses partenaires des solutions solaires photovoltaïque innovantes et adaptés à leurs besoins. </p>
+                                <p>Nous sommes engagé pour rendre l’énergie solaire accessible à tous et d’en faire une réelle alternative à la production d’énergie conventionnelle. Allant du petit kit offgrid aux solutions industrielles en passant par l’électrification
+                                    de village et le pompage solaire, notre équipe dispose d’une expertise terrain qui vous assiste au quotidien dans vos projets.</p>
+                                <p>Parce que chaque projet est unique, nos partenaires EPC et installateurs pv sont formés sur l’ensemble de nos solutions solaire et produits afin d'assurer la qualité et la continuité de service de vos installations solaires.</p>
+                            </div>
+                        </section>
+
+                    </div>
+                </div>
+
+            </div>
+            <div class="flex_cell no_margin av_one_half  avia-builder-el-22  el_after_av_cell_one_half  avia-builder-el-last   av-hide-on-mobile  " style='background: url(https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/home_01d.png) center no-repeat scroll;vertical-align:middle;padding: 500px 0px 200px 0px;background-color:#f8f8f8;'>
+                <div class='flex_cell_inner'></div>
+            </div>
+        </div>
+    </div>
+    <div class='main_color   avia-builder-el-33  el_after_av_section  el_before_av_section  masonry-not-first masonry-no-border container_wrap fullsize'>
+        <div id='av-masonry-1' class='av-masonry  noHover av-fixed-size av-large-gap av-hover-overlay-active av-masonry-col-6 av-caption-on-hover av-caption-style- av-masonry-gallery     ' style='background-color:#008ad3; '>
+            <div class='av-masonry-container isotope av-js-disabled '>
+                <div class='av-masonry-entry isotope-item av-masonry-item-no-image '></div>
+                <a href="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/Autoconsommation-40kWc-Rabat.jpg" id='av-masonry-1-item-352' data-av-masonry-item='352' class='av-masonry-entry isotope-item post-352 attachment type-attachment status-inherit hentry  av-masonry-item-with-image'
+                    title="Autoconsommation 40 kWc Rabat" itemprop="thumbnailUrl">
+                    <div class='av-inner-masonry-sizer'></div>
+                    <figure class='av-inner-masonry main_color'>
+                        <div class="av-masonry-outerimage-container">
+                            <div class="av-masonry-image-container" style="background-image: url(https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/Autoconsommation-40kWc-Rabat.jpg);"></div>
+                        </div>
+                        <figcaption class='av-inner-masonry-content site-background'>
+                            <div class='av-inner-masonry-content-pos'>
+                                <div class='av-inner-masonry-content-pos-content'>
+                                    <div class='avia-arrow'></div>
+                                    <h3 class='av-masonry-entry-title entry-title' itemprop="headline">Autoconsommation 40 kWc Rabat</h3>
+                                </div>
+                            </div>
+                        </figcaption>
+                    </figure>
+                </a>
+                <!--end av-masonry entry-->
+                <a href="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/IMG-20190303-WA0018.jpg" id='av-masonry-1-item-350' data-av-masonry-item='350' class='av-masonry-entry isotope-item post-350 attachment type-attachment status-inherit hentry  av-masonry-item-with-image'
+                    title="Service client cleanergy maroc" itemprop="thumbnailUrl">
+                    <div class='av-inner-masonry-sizer'></div>
+                    <figure class='av-inner-masonry main_color'>
+                        <div class="av-masonry-outerimage-container">
+                            <div class="av-masonry-image-container" style="background-image: url(https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/IMG-20190303-WA0018.jpg);"></div>
+                        </div>
+                        <figcaption class='av-inner-masonry-content site-background'>
+                            <div class='av-inner-masonry-content-pos'>
+                                <div class='av-inner-masonry-content-pos-content'>
+                                    <div class='avia-arrow'></div>
+                                    <h3 class='av-masonry-entry-title entry-title' itemprop="headline">Service client cleanergy maroc</h3>
+                                </div>
+                            </div>
+                        </figcaption>
+                    </figure>
+                </a>
+                <!--end av-masonry entry-->
+                <a href="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/img4-min.jpg" id='av-masonry-1-item-355' data-av-masonry-item='355' class='av-masonry-entry isotope-item post-355 attachment type-attachment status-inherit hentry  av-masonry-item-with-image' title="pompage solaire tinghir cleanergy"
+                    itemprop="thumbnailUrl">
+                    <div class='av-inner-masonry-sizer'></div>
+                    <figure class='av-inner-masonry main_color'>
+                        <div class="av-masonry-outerimage-container">
+                            <div class="av-masonry-image-container" style="background-image: url(https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/img4.jpg);"></div>
+                        </div>
+                        <figcaption class='av-inner-masonry-content site-background'>
+                            <div class='av-inner-masonry-content-pos'>
+                                <div class='av-inner-masonry-content-pos-content'>
+                                    <div class='avia-arrow'></div>
+                                    <h3 class='av-masonry-entry-title entry-title' itemprop="headline">pompage solaire tinghir cleanergy</h3>
+                                </div>
+                            </div>
+                        </figcaption>
+                    </figure>
+                </a>
+                <!--end av-masonry entry-->
+                <a href="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/installation-autoconsommation-industrielle-tanger.jpeg" id='av-masonry-1-item-353' data-av-masonry-item='353' class='av-masonry-entry isotope-item post-353 attachment type-attachment status-inherit hentry  av-masonry-item-with-image'
+                    title="Installation autoconsommation industrielle Tanger" itemprop="thumbnailUrl">
+                    <div class='av-inner-masonry-sizer'></div>
+                    <figure class='av-inner-masonry main_color'>
+                        <div class="av-masonry-outerimage-container">
+                            <div class="av-masonry-image-container" style="background-image: url(https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/installation-autoconsommation-industrielle-tanger.jpeg);"></div>
+                        </div>
+                        <figcaption class='av-inner-masonry-content site-background'>
+                            <div class='av-inner-masonry-content-pos'>
+                                <div class='av-inner-masonry-content-pos-content'>
+                                    <div class='avia-arrow'></div>
+                                    <h3 class='av-masonry-entry-title entry-title' itemprop="headline">Installation autoconsommation industrielle Tanger</h3>
+                                </div>
+                            </div>
+                        </figcaption>
+                    </figure>
+                </a>
+                <!--end av-masonry entry-->
+                <a href="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/Formation-installateur-solaire-cleanergy-maroc.jpg" id='av-masonry-1-item-354' data-av-masonry-item='354' class='av-masonry-entry isotope-item post-354 attachment type-attachment status-inherit hentry  av-masonry-item-with-image'
+                    title="Formation installateur solaire cleanergy maroc" itemprop="thumbnailUrl">
+                    <div class='av-inner-masonry-sizer'></div>
+                    <figure class='av-inner-masonry main_color'>
+                        <div class="av-masonry-outerimage-container">
+                            <div class="av-masonry-image-container" style="background-image: url(https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/Formation-installateur-solaire-cleanergy-maroc.jpg);"></div>
+                        </div>
+                        <figcaption class='av-inner-masonry-content site-background'>
+                            <div class='av-inner-masonry-content-pos'>
+                                <div class='av-inner-masonry-content-pos-content'>
+                                    <div class='avia-arrow'></div>
+                                    <h3 class='av-masonry-entry-title entry-title' itemprop="headline">Formation installateur solaire cleanergy maroc</h3>
+                                </div>
+                            </div>
+                        </figcaption>
+                    </figure>
+                </a>
+                <!--end av-masonry entry-->
+                <a href="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/img2.jpeg" id='av-masonry-1-item-351' data-av-masonry-item='351' class='av-masonry-entry isotope-item post-351 attachment type-attachment status-inherit hentry  av-masonry-item-with-image' title="Formation cleanergy kehua france au maroc"
+                    itemprop="thumbnailUrl">
+                    <div class='av-inner-masonry-sizer'></div>
+                    <figure class='av-inner-masonry main_color'>
+                        <div class="av-masonry-outerimage-container">
+                            <div class="av-masonry-image-container" style="background-image: url(https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/img2.jpeg);"></div>
+                        </div>
+                        <figcaption class='av-inner-masonry-content site-background'>
+                            <div class='av-inner-masonry-content-pos'>
+                                <div class='av-inner-masonry-content-pos-content'>
+                                    <div class='avia-arrow'></div>
+                                    <h3 class='av-masonry-entry-title entry-title' itemprop="headline">Formation cleanergy kehua france au maroc</h3>
+                                </div>
+                            </div>
+                        </figcaption>
+                    </figure>
+                </a>
+                <!--end av-masonry entry-->
+            </div>
+        </div>
+    </div>
+    <!-- close section -->
+    <div id='feature-list' class='avia-section main_color avia-section-huge avia-no-border-styling avia-bg-style-scroll  avia-builder-el-34  el_after_av_masonry_gallery  el_before_av_section   av-arrow-down-section container_wrap fullsize' style="background-image: linear-gradient(to right bottom, #0192d8, #0087d2, #007dcc, #0d72c5, #1a67bd);">
+        <div class='container subscribe'>
+            <div class='template-page av-content-full alpha units'>
+                <div class='post-entry post-entry-type-page post-entry-206'>
+                    <div class='entry-content-wrapper clearfix'>
+                        <div style='padding-bottom:0px; color:#ffffff;font-size:40px;' class='av-special-heading av-special-heading-h1 custom-color-heading blockquote modern-quote modern-centered  avia-builder-el-35  el_before_av_hr  avia-builder-el-first   av-inherit-size '>
+                            <h1 class='av-special-heading-tag ' itemprop="headline">Abonnez-vous dès maintenant à notre newsletter<br /></h1>
+                            <div class='special-heading-border'>
+                                <div class='special-heading-inner-border' style='border-color:#ffffff'></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- close content main div -->
+            <div class='template-page av-content-full alpha units'>
+                <div class='post-entry post-entry-type-page post-entry-206'>
+                    <div class='entry-content-wrapper clearfix'>
+                        <div style='padding-bottom:20px; color:#ffffff;font-size:40px;' class='av-special-heading av-special-heading-h1 custom-color-heading blockquote modern-quote modern-centered  avia-builder-el-59  el_before_av_one_fifth  avia-builder-el-first   av-inherit-size '>
+                            <h1 class='av-special-heading-tag ' itemprop="headline">et suivez nous sur les réseaux sociaux</h1>
+                            <div class='special-heading-border'>
+                                <div class='special-heading-inner-border' style='border-color:#ffffff'></div>
+                            </div>
+                        </div>
+                        <div class="flex_column av_one_fifth  av-animated-generic fade-in  flex_column_div av-zero-column-padding first  avia-builder-el-60  el_after_av_heading  el_before_av_three_fifth  " style='border-radius:0px; '></div>
+                        <div class="flex_column av_three_fifth  av-animated-generic fade-in  flex_column_div av-zero-column-padding   avia-builder-el-61  el_after_av_one_fifth  el_before_av_one_fifth  " style='border-radius:0px; '>
+
+                            <!-- <iframe width="100%" height="100%" scrolling="no" frameborder="0" src="https://cleanergymaroc.com?mailpoet_form_iframe=2" class="mailpoet_form_iframe" id="mailpoet_form_iframe" vspace="0" tabindex="0" onload="if (window['MailPoet']) MailPoet.Iframe.autoSize(this);" marginwidth="0" marginheight="0" hspace="0" allowtransparency="true"></iframe> -->
+                            <div id="ajaxresponse_1" class="ajaxresponse ajaxresponse_1 hidden"></div>
+
+                        </div>
+                        <div class="flex_column av_one_fifth  av-animated-generic fade-in  flex_column_div av-zero-column-padding   avia-builder-el-64  el_after_av_three_fifth  avia-builder-el-last  " style='border-radius:0px; '></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class='av-extra-border-element border-extra-arrow-down'>
+            <div class='av-extra-border-outer'>
+                <div class='av-extra-border-inner' style='background-color:#0e72c5;'></div>
+            </div>
+        </div>
+    </div>
+    <section class="partenaire pb-4">
+        <div class="container">
+            <div class="gt3_spacing gt3_spacing-height_tablet-on gt3_spacing-height_mobile-on">
+                <div class="gt3_spacing-height gt3_spacing-height_default" style="height:70px;"></div>
+            </div>
+            <div class="vc_separator wpb_content_element vc_separator_align_right vc_sep_width_30 vc_sep_pos_align_left vc_separator-has-text">
+                <span class="vc_sep_holder vc_sep_holder_l"><span style="border-color:#5dbafc;" class="vc_sep_line"></span></span>
+                <h4 style="color:#565b7a">PARTENAIRES</h4>
+                <span class="vc_sep_holder vc_sep_holder_r"><span style="border-color:#5dbafc;" class="vc_sep_line"></span></span>
+            </div>
+            <div class="gt3_spacing gt3_spacing-height_tablet-on gt3_spacing-height_mobile-on">
+                <div class="gt3_spacing-height gt3_spacing-height_default" style="height:70px;"></div>
+            </div>
+            <div class="owl1">
+            <div class="item"><img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/elum-logo.jpg"></div>
+                <div class="item"><img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/huawei.png"></div>
+                <div class="item"><img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/citel.png"></div>
+                <div class="item"><img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/tesla.png"></div>
+                <div class="item"><img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/jasolar.png"></div>
+                <div class="item"><img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/jinko.png"></div>
+				<div class="item"><img src="https://cleanergymaroc.com/wp-content/uploads/2025/07/logo-longi-1.png"></div>
+			    <div class="item"><img src="https://cleanergymaroc.com/wp-content/uploads/2025/07/logo-trina-2.png"></div>
+                <!-- <div class="item"><img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/jyc.png"></div> -->
+                <div class="item"><img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/kbe.png"></div>
+                <!-- <div class="item"><img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/kehua.png"></div> -->
+                <!-- <div class="item"><img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/kstar.png"></div> -->
+                <div class="item"><img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/onesto.png"></div>
+                <!-- <div class="item"><img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/optisolar.png"></div> -->
+                <div class="item"><img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/pce.png"></div>
+                <div class="item"><img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/phocos.png"></div>
+				<div class="item"><img src="https://cleanergymaroc.com/wp-content/uploads/2025/07/LOGO-SACOLAR-1.png"></div>
+				<div class="item"><img src="https://cleanergymaroc.com/wp-content/uploads/2025/07/logo-must-1.png"></div>
+				<div class="item"><img src="https://cleanergymaroc.com/wp-content/uploads/2025/07/logo-deye-1.png"></div>
+                <div class="item"><img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/qcells.png"></div>
+                <div class="item"><img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/solarlog.png"></div>
+                <div class="item"><img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/topcable.png"></div>
+				<div class="item"><img src="https://cleanergymaroc.com/wp-content/uploads/2025/07/logo-dc-protect-1.png"></div>
+				<div class="item"><img src="https://cleanergymaroc.com/wp-content/uploads/2025/07/logo-unit.png"></div>
+				<div class="item"><img src="https://cleanergymaroc.com/wp-content/uploads/2025/07/logo-elejoy-1.png"></div>
+				<div class="item"><img src="https://cleanergymaroc.com/wp-content/uploads/2025/07/logo-walbox.png"></div>
+				<div class="item"><img src="https://cleanergymaroc.com/wp-content/uploads/2025/07/logo-seven-solar-1.jpg.png"></div>
+                <div class="item"><img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/ultracell.png"></div>
+				<div class="item"><img src="https://cleanergymaroc.com/wp-content/uploads/2025/07/logo-outdo.png"></div>
+				<div class="item"><img src="https://cleanergymaroc.com/wp-content/uploads/2025/07/logo-dyness.png"></div>
+				<div class="item"><img src="https://cleanergymaroc.com/wp-content/uploads/2025/07/Logo-pylontech.png"></div>
+				<div class="item"><img src="https://cleanergymaroc.com/wp-content/uploads/2025/07/logo-weco.png"></div>
+                <div class="item"><img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/veichi.png"></div>
+                <div class="item"><img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/wibeee.png"></div>
+                <div class="item"><img src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/xsolax.png"></div>
+				
+            </div>
+            <div class="gt3_spacing gt3_spacing-height_tablet-on gt3_spacing-height_mobile-on">
+                <div class="gt3_spacing-height gt3_spacing-height_default" style="height:70px;"></div>
+            </div>
+
+        </div>
+    </section>
+    					
+           
+            <footer class="bg-footer">
+               <div class="container">
+                   <div class="row">
+                      <div class="col-lg-3 col-md-4 col-sm-6">
+                         <div class="fw-divider-space " style="margin-top: 12px;"></div>
+                         <div id="recent-posts-2" class="widget-odd widget-last widget-first widget-1 type-2 special-title widget widget_recent_entries">
+                            <h4 class="widget-title"></h4>
+                            <img class="footer-logo pb-4 img-fluid" src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/img/logo-white.png" alt=""><br>
+                           Fournisseur de solutions solaires<br>
+                            
+           
+                         </div>
+                         <div class="divider_95 visible-lg visible-md "></div>
+                      </div>
+                      <div class="col-lg-3 col-md-2 col-sm-6">
+                         <div class="fw-divider-space " style="margin-top: 12px;"></div>
+                         <div id="text-7" class="widget-odd widget-last widget-first widget-1 special-title widget widget_text">
+                            <h4 class="footer-title pb-3">Lien utiles</h4>
+                               <li><a href="Accueil">Accueil</a></li>
+                               <li><a href="produit">Produits</a></li>
+                               <li><a href="solution">Solutions</a></li>
+                               <li><a href="contact">Contact</a></li>
+                               <li><a href="faq">FAQ</a></li>
+                         </div>
+                         <div class="divider_95 visible-lg visible-md "></div>
+                      </div>
+                      <div class="col-lg-2 col-md-2 col-sm-6">
+                        <div class="fw-divider-space " style="margin-top: 12px;"></div>
+                        <div id="dotdigital_icons_list-3" class="widget-odd widget-last widget-first widget-1 special-title type-2 widget widget_icons_list">
+                           <h4 class="footer-title pb-3">Réseaux sociaux</h4>
+                           <div class="widget-icons-list no-bullets no-top-border no-bottom-border">
+                            
+                              <div class="media small-teaser inline-block margin_0">
+                                 <div class="media-left">
+                                     <i class="fa fa-facebook highlight"></i>
+                                 </div>
+                                 <div class="media-body darklinks">
+                                     <a href="https://www.facebook.com/cleanergypv" target="_blank" class="icon-title">Facebook</a>
+                                 </div>
+                             </div>
+                             
+                          <div class="media small-teaser inline-block margin_0">
+                           <div class="media-left">
+                               <i class="fa fa-instagram highlight"></i>
+                           </div>
+                           <div class="media-body darklinks">
+                           <a href="https://www.instagram.com/cleanergymaroc/" target="_blank" class="icon-title">Instagram</a>
+                           </div>
+                       </div>
+							<div class="media small-teaser inline-block margin_0">
+                           <div class="media-left">
+                               <i class="fa fa-linkedin"></i>
+                           </div>
+                           <div class="media-body darklinks">
+                           <a href="https://www.linkedin.com/company/cleanergy-morocco/posts/?feedView=all" target="_blank" class="icon-title">LinkedIn</a>
+                           </div>
+                       </div>   
+                       
+     
+                           </div>
+                        </div>
+                        <div class="divider_95 visible-lg visible-md "></div>
+                      </div>
+                      <div class="col-lg-4 col-md-4 col-sm-6">
+                         <div class="fw-divider-space " style="margin-top: 12px;"></div>
+                         <div id="dotdigital_icons_list-3" class="widget-odd widget-last widget-first widget-1 special-title type-2 widget widget_icons_list">
+                            <h4 class="footer-title pb-3">Contactez Nous</h4>
+                            <div class="widget-icons-list no-bullets no-top-border no-bottom-border">
+                               <div class="media small-teaser inline-block margin_0">
+                                  <div class="media-left">
+                                     <i class="fa fa-map-marker highlight"></i>
+                                  </div>
+                                  <div class="media-body darklinks">
+                                   Lot n°195/206 Zone Industrielle SAPINO, BP22, Nouaceur 27000 Casablanca, Maroc						
+                                  </div>
+                               </div>
+                               <div class="media small-teaser inline-block margin_0">
+                                  <div class="media-left">
+                                     <i class="fa fa-phone highlight"></i>
+                                  </div>
+                                  <div class="media-body darklinks">
+                                  +212(0)5 22 07 72 77<br>	
+                                  <!-- +212(0)5 22 33 99 90 -->
+									  
+                                  </div>
+                               </div>
+                               <div class="media small-teaser inline-block margin_0">
+                                  <div class="media-left">
+                                     <i class="fa fa-envelope highlight"></i>
+                                  </div>
+                                  <div class="media-body darklinks">
+                                     <a href="/cdn-cgi/l/email-protection#30535f5e4451534470535c55515e554257495d51425f531e535f5d"><span class="__cf_email__" data-cfemail="086b67667c696b7c486b646d69666d7a6f7165697a676b266b6765">[email&#160;protected]</span></a>
+                                  </div>
+                               </div>
+                               <div class="media small-teaser inline-block margin_0">
+                                 <div class="media-left">
+                                    <i class="fa fa-clock-o highlight"></i>
+                                 </div>
+                                 <div class="media-body darklinks">
+                                    Du Lundi au Vendredi - du 9.00 au 18.30 <br>
+                                    Samedi - du 9.00 au 12.00							
+                                 </div>
+                              </div>
+                            </div>
+                         </div>
+                         <div class="divider_95 visible-lg visible-md "></div>
+                      </div>
+                   </div>
+                   <div class="copy">
+                       <!-- <img src="assets/img/icon-solar.jpg" class="icon-solar" alt="icon-solar"> -->
+                           © Copyright © 2025 CLEANERGY MAROC - Tous droits réservés. 
+                       </div>
+                </div>
+           </footer>
+            <!-- end main -->
+         </div>
+         <!-- end wrap_all -->
+      </div>
+      <a href='#top' title='Scroll to top' id='scroll-top-link' aria-hidden='true'><i class="fa fa-chevron-up"></i></a>
+      <div id="fb-root"></div>
+      <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="7cbdfb6dc6f84805da7f4bd7-text/javascript" src='https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/js/jquery.js'></script>
+      <!-- <script type='text/javascript' src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/js/popper.min.js"></script> -->
+      <script type="7cbdfb6dc6f84805da7f4bd7-text/javascript" src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/js/bootstrap.min.js"></script>
+      <script type="7cbdfb6dc6f84805da7f4bd7-text/javascript" src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/js/owl.carousel.min.js"></script>
+      <script type="7cbdfb6dc6f84805da7f4bd7-text/javascript" src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/js/sticky-kit.min.js"></script>
+      <script type="7cbdfb6dc6f84805da7f4bd7-text/javascript" src="https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/js/main.js"></script>
+
+
+      <script type="7cbdfb6dc6f84805da7f4bd7-text/javascript">
+         jQuery(function ($) {
+         $('.owl-carousel').owlCarousel({
+          loop:true,
+          margin:10,
+          smartSpeed:450,
+          autoplay:false,
+          autoplayTimeout:6000,
+          autoplayHoverPause:true,
+          animateOut: 'fadeOut',
+          responsiveClass:true,
+             responsive:{
+         0:{
+            items:1
+         },
+         600:{
+            items:1
+         },
+         1000:{
+            items:1
+         }
+         }
+         })})
+
+
+      </script>
+      <script type="7cbdfb6dc6f84805da7f4bd7-text/javascript">
+                  jQuery(function ($) {
+      $(".owl1").owlCarousel({
+    loop: true,
+    autoplay: true,
+    owl2row: true,
+    nav:true,
+    navText : ["",""],
+    rewindNav : true,
+    dots: false,
+    items: 3,
+    owl2row: true,
+    margin: 50,
+    responsive: {
+        0: {
+            items: 1
+        },
+        650: {
+            items: 3
+        },
+        991: {
+            items: 5
+        }
+      }
+         })})
+      </script>
+<script type="7cbdfb6dc6f84805da7f4bd7-text/javascript">
+function goBack() {
+  window.history.back();
+}
+</script>
+<script type="7cbdfb6dc6f84805da7f4bd7-text/javascript">
+/* Loop through all dropdown buttons to toggle between hiding and showing its dropdown content - This allows the user to have multiple dropdowns without any conflict */
+var dropdown = document.getElementsByClassName("dropdown-btn");
+var i;
+
+for (i = 0; i < dropdown.length; i++) {
+  dropdown[i].addEventListener("click", function() {
+  this.classList.toggle("active");
+  var dropdownContent = this.nextElementSibling;
+  if (dropdownContent.style.display === "block") {
+  dropdownContent.style.display = "none";
+  } else {
+  dropdownContent.style.display = "block";
+  }
+  });
+}
+
+
+</script>
+
+<script type="7cbdfb6dc6f84805da7f4bd7-text/javascript">
+    /* <![CDATA[ */
+    var wc_single_product_params = {"i18n_required_rating_text":"Please select a rating","review_rating_required":"yes","flexslider":{"rtl":false,"animation":"slide","smoothHeight":true,"directionNav":false,"controlNav":"thumbnails","slideshow":false,"animationSpeed":500,"animationLoop":false},"zoom_enabled":"","photoswipe_enabled":"","photoswipe_options":{"shareEl":false,"closeOnScroll":false,"history":false,"hideAnimationDuration":0,"showAnimationDuration":0},"flexslider_enabled":""};
+    /* ]]> */
+    </script>
+
+<script type="7cbdfb6dc6f84805da7f4bd7-text/javascript" src='https://cleanergymaroc.com/wp-content/themes/cleanergy/assets/js/avia-footer-scripts-1d9bc62232ebcadb2309d4d9870aa4e0.js'></script>
+<script async src='https://www.google-analytics.com/analytics.js' type="7cbdfb6dc6f84805da7f4bd7-text/javascript"></script>
+<script type="7cbdfb6dc6f84805da7f4bd7-text/javascript">
+	jQuery(document).ready(function($){
+  
+  window.onload = function (){
+    $(".bts-popup").delay(1000).addClass('is-visible');
+	}
+  
+	//open popup
+	$('.bts-popup-trigger').on('click', function(event){
+		event.preventDefault();
+		$('.bts-popup').addClass('is-visible');
+	});
+	
+	//close popup
+	$('.bts-popup').on('click', function(event){
+		if( $(event.target).is('.bts-popup-close') || $(event.target).is('.bts-popup') ) {
+			event.preventDefault();
+			$(this).removeClass('is-visible');
+		}
+	});
+	//close popup when clicking the esc keyboard button
+	$(document).keyup(function(event){
+    	if(event.which=='27'){
+    		$('.bts-popup').removeClass('is-visible');
+	    }
+    });
+});
+	</script>
+
+<script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="7cbdfb6dc6f84805da7f4bd7-|49" defer></script><script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9f2d6dac9962993a',t:'MTc3NzI4ODcyNg=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+
+
+</html>
+<!-- Cached by WP-Optimize (gzip) - https://teamupdraft.com/wp-optimize/ - Last modified: 26 April 2026 13 h 18 min (Europe/Paris UTC:2) -->

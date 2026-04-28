@@ -1,0 +1,2050 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panneaux Solaires - VALOXY Services</title>
+    <meta name="description" content="Découvrez les panneaux solaires disponibles chez VALOXY Services : Jinko, Trina, Canadian Solar, JA Solar, MUST, Sungrow, INVT et Solax.">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/style.css">
+
+    <style>
+        :root{
+            --primary-color: #075ca7;
+            --primary-dark: #043b6c;
+            --primary-light: #0d74cf;
+            --secondary-color: #fff5df;
+            --text-color: #1d2b3a;
+            --white: #ffffff;
+            --accent-color: #f8ab1a;
+            --border-soft: #dce8f4;
+            --surface-soft: #f6fafd;
+            --shadow: 0 14px 34px rgba(7, 92, 167, 0.14);
+            --radius: 18px;
+        }
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            background:
+                radial-gradient(circle at top left, rgba(248, 171, 26, 0.12), transparent 24%),
+                linear-gradient(180deg, #fbfdff 0%, #f4f9fd 100%);
+            color: var(--text-color);
+        }
+
+        img{
+            max-width: 100%;
+            display: block;
+        }
+
+        a{
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container{
+            width: min(1200px, 92%);
+            margin: auto;
+        }
+
+        .section--medium{
+            padding: 60px 0;
+        }
+
+        .overlay{}
+
+        .header__area{
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.96);
+            box-shadow: 0 10px 28px rgba(7, 92, 167, 0.08);
+            backdrop-filter: blur(14px);
+        }
+
+        .header__area--top,
+        .header__area--bottom{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 8px 0;
+        }
+
+        .header__area--top{
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+            align-items: center;
+        }
+
+        .links{
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .links a{
+            font-weight: 600;
+            transition: .3s;
+        }
+
+        .links a:hover{
+            color: var(--accent-color);
+        }
+
+        .logo{
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            justify-self: center;
+        }
+
+        .logo__link{
+            background: transparent;
+            box-shadow: none;
+            border: none;
+        }
+
+        .logo img{
+            width: 180px;
+            max-width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .actions{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .panier--btn{
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: linear-gradient(180deg, #fffaf0 0%, #ffe8b6 100%);
+            border: 1px solid rgba(248, 171, 26, 0.28);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: .3s;
+        }
+
+        .panier--btn:hover{
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(248, 171, 26, 0.2);
+        }
+
+        .category__btn{
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+            color: #fff;
+            padding: 12px 18px;
+            border-radius: 12px;
+            font-weight: 700;
+            box-shadow: 0 12px 24px rgba(7, 92, 167, 0.2);
+        }
+
+        .search{
+            flex: 1;
+        }
+
+        .search form{
+            display: flex;
+            background: #fff;
+            border: 1px solid var(--border-soft);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(7, 92, 167, 0.06);
+        }
+
+        .search input{
+            flex: 1;
+            border: none;
+            outline: none;
+            padding: 14px 16px;
+            background: transparent;
+            font-size: 15px;
+        }
+
+        .search button{
+            border: none;
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+            color: white;
+            padding: 14px 18px;
+            cursor: pointer;
+        }
+
+        .page-hero{
+            background: linear-gradient(135deg, #edf5fc, #ffffff);
+            padding: 40px 0 20px;
+        }
+
+        .page-hero h1{
+            font-size: 38px;
+            color: var(--primary-dark);
+            margin-bottom: 10px;
+        }
+
+        .page-hero p{
+            color: #567063;
+            font-size: 16px;
+            line-height: 1.7;
+            max-width: 800px;
+        }
+
+        .products-page{
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 28px;
+            align-items: start;
+        }
+
+        .filter__sidebar{
+            background: #fff;
+            border: 1px solid var(--border-soft);
+            border-radius: 20px;
+            padding: 22px;
+            box-shadow: 0 14px 28px rgba(7, 92, 167, 0.08);
+            position: sticky;
+            top: 110px;
+        }
+
+        .sidebar-top{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 18px;
+        }
+
+        .sidebar-top h2{
+            font-size: 22px;
+            color: var(--primary-dark);
+        }
+
+        .filter__area .box h3{
+            font-size: 18px;
+            margin-bottom: 16px;
+            color: var(--primary-color);
+        }
+
+        .brands{
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .categories-filter{
+            display: grid;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .categories-filter .item{
+            display: grid;
+            grid-template-columns: 46px 1fr;
+            align-items: center;
+            gap: 12px;
+            padding: 10px 12px;
+            background: var(--surface-soft);
+            border-radius: 12px;
+            border: 1px solid var(--border-soft);
+            cursor: pointer;
+            transition: .25s ease;
+        }
+
+        .categories-filter .item:hover,
+        .categories-filter .item:has(input:checked){
+            border-color: rgba(248, 171, 26, 0.58);
+            background: #fffaf0;
+            box-shadow: 0 10px 20px rgba(248, 171, 26, 0.12);
+        }
+
+        .categories-filter .item img{
+            width: 46px;
+            height: 46px;
+            object-fit: contain;
+            border-radius: 12px;
+            background: #fff;
+        }
+
+        .brands .item{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 12px;
+            background: var(--surface-soft);
+            border-radius: 12px;
+            border: 1px solid var(--border-soft);
+        }
+
+        .drawer-category-link.is-active{
+            border-color: rgba(248, 171, 26, 0.65);
+            background: #fffaf0;
+            color: var(--primary-dark);
+        }
+
+        .brands label,
+        .categories-filter label{
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .filter-reset{
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            border: 1px solid var(--border-soft);
+            border-radius: 999px;
+            background: #fff;
+            color: var(--primary-dark);
+            padding: 8px 12px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+        }
+
+        .heading__primary{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 24px;
+            gap: 20px;
+        }
+
+        .heading__primary h2{
+            font-size: 30px;
+            color: var(--primary-dark);
+        }
+
+        .products__area{
+            background: linear-gradient(to bottom, #f7fbff, #eef5fb);
+        }
+
+        .product-item{
+            background: #fff;
+            border-radius: 22px;
+            overflow: hidden;
+            border: 1px solid var(--border-soft);
+            box-shadow: 0 14px 28px rgba(7, 92, 167, 0.08);
+            transition: .3s;
+            height: 100%;
+        }
+
+        .product-item:hover{
+            transform: translateY(-6px);
+            box-shadow: var(--shadow);
+        }
+
+        .product-item .top{
+            position: relative;
+            padding: 16px;
+            background: linear-gradient(180deg, #f8fbff 0%, #eef5fb 100%);
+        }
+
+        .product-item .top img{
+            width: 100%;
+            height: 250px;
+            object-fit: contain;
+            border-radius: 16px;
+            background: #fff;
+        }
+
+        .float--actions{
+            position: absolute;
+            top: 18px;
+            right: 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            z-index: 2;
+        }
+
+        .btn--height-40-40{
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+            color: #fff;
+            transition: .3s;
+        }
+
+        .btn--height-40-40:hover{
+            background: linear-gradient(135deg, var(--accent-color), #f39a00);
+        }
+
+        .content{
+            padding: 20px;
+        }
+
+        .content h3{
+            font-size: 20px;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+
+        .product-meta{
+            margin-top: 10px;
+            font-size: 14px;
+            color: #657b71;
+        }
+
+        .product-badge{
+            display: inline-block;
+            background: rgba(248, 171, 26, 0.14);
+            color: #925f00;
+            padding: 8px 14px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .new-photo-section{
+            background: linear-gradient(180deg, #ffffff 0%, #f4f9fd 100%);
+        }
+
+        .new-photo-section__intro{
+            max-width: 820px;
+            margin-bottom: 26px;
+            color: #5d748a;
+            line-height: 1.75;
+            font-size: 15px;
+        }
+
+        .new-photo-section__count{
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 14px;
+            border-radius: 999px;
+            background: #ffffff;
+            border: 1px solid var(--border-soft);
+            color: var(--primary-dark);
+            font-size: 13px;
+            font-weight: 800;
+            box-shadow: 0 8px 18px rgba(7, 92, 167, 0.08);
+        }
+
+        .new-photo-gallery{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 20px;
+        }
+
+        .new-photo-card{
+            background: #fff;
+            border: 1px solid var(--border-soft);
+            border-radius: 22px;
+            overflow: hidden;
+            box-shadow: 0 14px 28px rgba(7, 92, 167, 0.08);
+            transition: .3s;
+            height: 100%;
+        }
+
+        .new-photo-card:hover{
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .new-photo-card__link{
+            display: block;
+            color: inherit;
+            height: 100%;
+        }
+
+        .new-photo-card__link:hover{
+            color: inherit;
+        }
+
+        .new-photo-card__media{
+            padding: 16px;
+            background: linear-gradient(180deg, #f8fbff 0%, #eef5fb 100%);
+        }
+
+        .new-photo-card__media img{
+            width: 100%;
+            height: 220px;
+            object-fit: contain;
+            border-radius: 16px;
+            background: #fff;
+        }
+
+        .new-photo-card__content{
+            padding: 18px 20px 22px;
+        }
+
+        .new-photo-card__badges{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+
+        .new-photo-card__badges .product-badge{
+            margin-bottom: 0;
+        }
+
+        .product-badge--source{
+            background: rgba(7, 92, 167, 0.12);
+            color: #0b5fa8;
+        }
+
+        .new-photo-card__content h3{
+            font-size: 16px;
+            line-height: 1.45;
+            margin-bottom: 8px;
+            color: var(--primary-dark);
+        }
+
+        .new-photo-card__content p{
+            color: #5a6f84;
+            line-height: 1.6;
+            font-size: 14px;
+            margin: 0;
+        }
+
+        .swiper-button-prev,
+        .swiper-button-next{
+            color: var(--primary-color);
+        }
+
+        .price,
+        .totalprice{
+            display: block !important;
+        }
+
+        .discount{
+            display: inline-flex !important;
+        }
+
+        .cart-note{
+            display: grid;
+            gap: 8px;
+            margin: 16px 0 18px;
+        }
+
+        .cart-note label{
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--primary-dark);
+        }
+
+        .cart-note textarea{
+            width: 100%;
+            min-height: 92px;
+            resize: vertical;
+            border: 1px solid var(--border-soft);
+            border-radius: 14px;
+            padding: 12px 14px;
+            font: inherit;
+            color: var(--text-color);
+            background: #fff;
+            box-shadow: inset 0 1px 2px rgba(7, 92, 167, 0.04);
+        }
+
+        .cart-note textarea:focus{
+            outline: none;
+            border-color: var(--primary-light);
+            box-shadow: 0 0 0 4px rgba(13, 116, 207, 0.12);
+        }
+
+        .cart-note small{
+            color: #5f7488;
+            line-height: 1.5;
+        }
+
+        .cart-checkout-btn[disabled]{
+            opacity: .55;
+            cursor: not-allowed;
+        }
+
+        @media (max-width: 991px){
+            .products-page{
+                grid-template-columns: 1fr;
+            }
+
+            .filter__sidebar{
+                position: static;
+                padding: 18px;
+            }
+
+            .header__area--top,
+            .header__area--bottom{
+                flex-wrap: wrap;
+            }
+
+            .header__area--top{
+                grid-template-columns: minmax(0, 1fr) auto;
+            }
+
+            .links{
+                display: none;
+            }
+
+            .logo{
+                width: auto;
+                justify-self: start;
+                justify-content: flex-start;
+            }
+
+            .logo img{
+                width: 150px;
+            }
+
+            .actions{
+                justify-self: end;
+            }
+        }
+
+        @media (max-width: 768px){
+            .header__area--bottom{
+                flex-direction: column;
+                align-items: stretch;
+                padding: 6px 0 2px;
+                gap: 10px;
+            }
+
+            .category{
+                width: 100%;
+            }
+
+            .category__group{
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                width: 100%;
+                gap: 8px;
+            }
+
+            .category__btn{
+                width: 100%;
+                justify-content: center;
+                min-height: 44px;
+                padding: 10px 12px;
+                font-size: 13px;
+                text-align: center;
+            }
+
+            .search{
+                width: 100%;
+                display: block;
+            }
+
+            .search form{
+                margin: 0;
+                border-radius: 10px;
+            }
+
+            .search input{
+                padding: 10px 12px;
+                font-size: 14px;
+            }
+
+            .search button{
+                padding: 10px 12px;
+            }
+
+            .filter__sidebar{
+                border-radius: 14px;
+                padding: 10px;
+                max-height: 36vh;
+                overflow-y: auto;
+            }
+
+            .sidebar-top{
+                margin-bottom: 10px;
+            }
+
+            .sidebar-top h2{
+                font-size: 18px;
+            }
+
+            .filter__area .box h3{
+                font-size: 14px;
+                margin-bottom: 8px;
+            }
+
+            .categories-filter,
+            .brands{
+                display: flex;
+                gap: 8px;
+                overflow-x: auto;
+                padding-bottom: 6px;
+                margin-bottom: 14px;
+                scroll-snap-type: x proximity;
+                -webkit-overflow-scrolling: touch;
+            }
+
+            .categories-filter .item{
+                flex: 0 0 auto;
+                min-width: 112px;
+                grid-template-columns: 28px minmax(0, 1fr);
+                gap: 7px;
+                padding: 6px 8px;
+                border-radius: 999px;
+                scroll-snap-align: start;
+            }
+
+            .brands .item{
+                flex: 0 0 auto;
+                min-width: max-content;
+                padding: 6px 9px;
+                border-radius: 999px;
+            }
+
+            .categories-filter .item img{
+                width: 28px;
+                height: 28px;
+                border-radius: 999px;
+            }
+
+            .brands label,
+            .categories-filter label{
+                font-size: 11px;
+                white-space: nowrap;
+            }
+
+            .categories-filter input,
+            .brands input{
+                width: 14px;
+                height: 14px;
+            }
+
+            .page-hero h1{
+                font-size: 28px;
+            }
+
+            .heading__primary h2{
+                font-size: 24px;
+            }
+
+            .product-item .top img{
+                height: 210px;
+            }
+
+            .new-photo-gallery{
+                grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            }
+
+            .new-photo-card__media img{
+                height: 180px;
+            }
+        }
+
+        @media (max-width: 480px){
+            .container{
+                width: 94%;
+            }
+
+            .logo img{
+                width: 118px;
+            }
+
+            .panier--btn{
+                width: 38px;
+                height: 38px;
+            }
+
+            .category__group{
+                grid-template-columns: 1fr;
+            }
+
+            .categories-filter,
+            .brands{
+                display: flex;
+            }
+
+            .content h3{
+                font-size: 18px;
+            }
+
+            .price h4{
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay" data-overlay></div>
+
+    <header class="header__area">
+        <div class="container">
+            <div class="header__area--top">
+                <div class="links">
+                    <a href="index.html#products">Produits</a>
+                    <a href="index.html#devis">Devis</a>
+                    <a href="index.html#partners">Partenaires</a>
+                    <a href="products.html">Catalogue</a>
+                </div>
+
+                <div class="logo">
+                    <a href="index.html" class="logo__link">
+                        <img src="assets/images/logo.png" alt="VALOXY Services">
+                    </a>
+                </div>
+
+                <div class="actions">
+                    <a href="javascript:void(0)" class="panier--btn --mobile" id="toggle_search">
+                        <svg class="search_icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M14.83 16.27C13.27 17.52 11.29 18.27 9.13 18.27C4.09 18.27 0 14.18 0 9.13C0 4.09 4.09 0 9.13 0C14.18 0 18.27 4.09 18.27 9.13C18.27 11.29 17.52 13.27 16.27 14.83L20 18.56L18.56 20L14.83 16.27ZM16.24 9.13C16.24 13.06 13.06 16.24 9.13 16.24C5.21 16.24 2.03 13.06 2.03 9.13C2.03 5.21 5.21 2.03 9.13 2.03C13.06 2.03 16.24 5.21 16.24 9.13Z" fill="#075ca7"/>
+                        </svg>
+                    </a>
+
+                    <a href="javascript:void(0)" class="panier--btn" id="button_panier" data-drawer-open="cart">
+                        <svg width="41" height="41" viewBox="0 0 41 41" fill="none">
+                            <path d="M32.434 9.378L27.568 4.513A5.158 5.158 0 0023.923 3h-10.9a5.158 5.158 0 00-5.545 1.513L4.513 9.378A5.158 5.158 0 003 13.023V28.789a5.158 5.158 0 005.158 5.158H28.789a5.158 5.158 0 005.158-5.158V13.023a5.158 5.158 0 00-1.513-3.645zM11.8 6.937a1.805 1.805 0 011.221-.5h10.9a1.805 1.805 0 011.221.5l2.94 2.94H8.863zM28.789 30.508H8.158a1.719 1.719 0 01-1.719-1.719V13.316h24.07V28.789a1.719 1.719 0 01-1.719 1.719z" transform="translate(2.345 1.903)" fill="#075ca7"/>
+                            <path d="M20.035 11a1.719 1.719 0 00-1.719 1.719 3.439 3.439 0 11-6.877 0 1.719 1.719 0 00-3.439 0 6.877 6.877 0 1013.754 0 1.719 1.719 0 00-1.719-1.719z" transform="translate(5.941 7.657)" fill="#075ca7"/>
+                        </svg>
+                        <span class="count d-none" id="my-cart-badge">0</span>
+                    </a>
+
+                    <a href="javascript:void(0)" class="panier--btn drawer--btn --mobile" data-drawer-open="menu">
+                        <svg class="theme-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <rect y="6" width="20" height="2" fill="#f8ab1a"></rect>
+                            <rect y="12" width="20" height="2" fill="#f8ab1a"></rect>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="header__area--bottom">
+                <div class="category">
+                    <div class="category__group">
+                        <a href="#" class="category__btn category__btn--menu" data-drawer-open="menu">
+                            <span class="menu-lines" aria-hidden="true">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </span>
+                            <span>Toutes les catégories</span>
+                        </a>
+                        <a href="#products-grid" class="category__btn">
+                            <i class="ri-grid-fill"></i>
+                            <span>Catalogue</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="search">
+                    <form action="#" id="searchForm">
+                        <input type="text" placeholder="Rechercher panneaux solaires..." name="search">
+                        <button type="submit"><i class="ri-arrow-right-line ri-2x"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="sidebar sidebar--menu" data-drawer="menu" aria-label="Menu mobile">
+        <div class="drawer-top">
+            <h2>Menu</h2>
+            <button class="drawer-close" type="button" data-drawer-close aria-label="Fermer le menu">
+                <i class="ri-close-line"></i>
+            </button>
+        </div>
+        <div class="drawer-content">
+            <div class="drawer-section">
+                <div class="drawer-nav">
+                    <a class="drawer-link" href="index.html"><i class="ri-home-5-line"></i><span>Accueil</span></a>
+                    <a class="drawer-link" href="products.html?category=panneaux#products-grid" data-filter-category="panneaux"><i class="ri-solar-panel-line"></i><span>Panneaux</span></a>
+                    <a class="drawer-link" href="index.html#products"><i class="ri-store-2-line"></i><span>Produits</span></a>
+                    <a class="drawer-link" href="index.html#devis"><i class="ri-customer-service-2-line"></i><span>Devis</span></a>
+                </div>
+            </div>
+            <div class="drawer-section">
+                <h3>Catégories</h3>
+                <div class="drawer-category-list">
+                    <a class="drawer-category-link" href="products.html?category=panneaux#products-grid" data-filter-category="panneaux"><img src="assets/images/panneaux-solaires_mADAqe3DKJ6SHWXnMNVn_panneaux solaires.webp" alt=""><span>Panneaux solaires</span></a>
+                    <a class="drawer-category-link" href="products.html?category=onduleurs#products-grid" data-filter-category="onduleurs"><img src="assets/images/onduleur-hybride-must-pro-52kva_pao0vxn9lxx7sZjB1Po9_GGHJ.png.png" alt=""><span>Onduleurs hybrides</span></a>
+                    <a class="drawer-category-link" href="products.html?category=ongrid#products-grid" data-filter-category="ongrid"><img src="assets/images/onduleur-on-grid_WeBY1GKtuupbp7VWabzt_Onduleur On-grid.webp" alt=""><span>Onduleurs On-Grid</span></a>
+                    <a class="drawer-category-link" href="products.html?category=regulateurs#products-grid" data-filter-category="regulateurs"><img src="assets/images/regulateur-solaire_mMFiBMXK67GqejUe7cgp_Régulateur de charge.webp" alt=""><span>Régulateurs</span></a>
+                    <a class="drawer-category-link" href="products.html?category=variateurs#products-grid" data-filter-category="variateurs"><img src="assets/images/variateur-solaire_0lfyxAtj7BhJun1F4fLj_Variateur solaire.webp" alt=""><span>Variateurs solaires</span></a>
+                    <a class="drawer-category-link" href="products.html?category=accessoires#products-grid" data-filter-category="accessoires"><img src="assets/images/cle-dongle-wifi-solax-power_i3SYOSooL8RucCjvxIM5_IMAGEE.png" alt=""><span>Accessoires</span></a>
+                    <a class="drawer-category-link" href="products.html?category=batteries#products-grid" data-filter-category="batteries"><img src="assets/images/batterie-solaire_totKyfr1jdMZoNTLQ2AY_batterie.webp" alt=""><span>Batteries</span></a>
+                    <a class="drawer-category-link" href="products.html?category=pompage#products-grid" data-filter-category="pompage"><img src="assets/images/pompage_QMjriX6DQqOqTCEAe44L_Pompe.webp" alt=""><span>Pompage solaire</span></a>
+                    <a class="drawer-category-link" href="products.html?category=eclairage#products-grid" data-filter-category="eclairage"><img src="assets/images/eclairage-exterieur_Mulx7KauXwRvzKfL1IKZ_Éclairage solaire.webp" alt=""><span>Éclairage solaire</span></a>
+                    <a class="drawer-category-link" href="products.html?category=coffrets#products-grid" data-filter-category="coffrets"><img src="assets/images/coffret_fINPuT1klJvdCsZpC85c_Coffret.webp" alt=""><span>Coffrets</span></a>
+                    <a class="drawer-category-link" href="products.html?category=stations#products-grid" data-filter-category="stations"><img src="assets/images/station-denergie-portable_hGdAAGKQAaP9EQKhIwWZ_Station d'energie.webp" alt=""><span>Stations d'énergie</span></a>
+                    <a class="drawer-category-link" href="products.html?category=cameras#products-grid" data-filter-category="cameras"><img src="assets/images/camera-solaire_2ztigI0H3r8N1q8s0ccV_camera solaire.webp" alt=""><span>Caméras solaires</span></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <aside class="sidebar__right" data-drawer="cart" aria-label="Panier">
+        <div class="cart-top">
+            <h2>Panier</h2>
+            <button class="cart-close" type="button" data-drawer-close aria-label="Fermer le panier">
+                <i class="ri-close-line"></i>
+            </button>
+        </div>
+        <div class="cart-body">
+            <div class="cart-empty" data-cart-empty>
+                <i class="ri-shopping-cart-2-line"></i>
+                <p>Votre panier est vide pour le moment.</p>
+            </div>
+            <div class="cart-items" data-cart-items></div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-summary">
+                <span>Articles</span>
+                <span data-cart-total-count>0</span>
+            </div>
+            <div class="cart-note">
+                <label for="cart-customer-note">Précisez votre besoin</label>
+                <textarea id="cart-customer-note" placeholder="Exemple : Je veux un devis, une livraison à Casablanca, ou un conseil sur la puissance adaptée."></textarea>
+                <small>Votre message sera ajouté automatiquement lors de la finalisation de la commande.</small>
+            </div>
+            <button class="fronty-btn-block cart-checkout-btn" type="button" data-cart-checkout>Finaliser la demande</button>
+        </div>
+    </aside>
+
+    <aside class="sidebar__right" data-drawer="product" aria-label="Détail produit">
+        <div class="cart-top">
+            <h2>Détail produit</h2>
+            <button class="cart-close" type="button" data-drawer-close aria-label="Fermer le détail produit">
+                <i class="ri-close-line"></i>
+            </button>
+        </div>
+        <div class="cart-body">
+            <div class="product-detail" data-product-detail></div>
+        </div>
+    </aside>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>Catalogue Produits Solaires</h1>
+            <p>
+                Retrouvez dans une seule grille les produits VALOXY Services, ainsi que les libellés
+                produits repris depuis Clean Energy.
+            </p>
+        </div>
+    </section>
+
+    <section class="service-strip">
+        <div class="container">
+            <div class="service-strip__grid">
+                <div class="service-strip__item">
+                    <i class="ri-truck-line"></i>
+                    <div><strong>Livraison partout au Maroc</strong><span>Sur tous les produits disponibles</span></div>
+                </div>
+                <div class="service-strip__item">
+                    <i class="ri-checkbox-circle-line"></i>
+                    <div><strong>Produits déjà en stock</strong><span>Sélection prête à être commandée</span></div>
+                </div>
+                <div class="service-strip__item">
+                    <i class="ri-customer-service-2-line"></i>
+                    <div><strong>Service client VALOXY</strong><span>Support et orientation technique</span></div>
+                </div>
+                <div class="service-strip__item">
+                    <i class="ri-award-line"></i>
+                    <div><strong>Qualité de service</strong><span>Réactivité, écoute et accompagnement</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products__area section--medium" id="products-grid">
+        <div class="container">
+            <div class="products-page">
+
+                <aside class="filter__sidebar">
+                    <div class="sidebar-top">
+                        <h2>Filtres</h2>
+                        <button class="filter-reset" type="button" data-filter-reset>Réinitialiser</button>
+                    </div>
+
+                    <div class="filter__area">
+                        <div class="box cat">
+                            <h3>Par catégories</h3>
+                            <div class="categories-filter">
+                                <div class="item">
+                                    <img src="assets/images/panneaux-solaires_mADAqe3DKJ6SHWXnMNVn_panneaux solaires.webp" alt="Panneaux solaires">
+                                    <div>
+                                        <input value="panneaux" type="checkbox" id="cat_panneaux" onchange="filterProducts()">
+                                        <label for="cat_panneaux">Panneaux solaires</label>
+                                    </div>
+                                </div>
+                                <div class="item">
+                                    <img src="assets/images/onduleur-hybride-must-pro-52kva_pao0vxn9lxx7sZjB1Po9_GGHJ.png.png" alt="Onduleurs hybrides">
+                                    <div>
+                                        <input value="onduleurs" type="checkbox" id="cat_onduleurs" onchange="filterProducts()">
+                                        <label for="cat_onduleurs">Onduleurs hybrides</label>
+                                    </div>
+                                </div>
+                                <div class="item">
+                                    <img src="assets/images/onduleur-injection-sunrgow-on-grid_81xq7Ou652CjCiAEHsEu_IMAGE1-3 (28).png" alt="Onduleurs d'injection On-Grid">
+                                    <div>
+                                        <input value="ongrid" type="checkbox" id="cat_ongrid" onchange="filterProducts()">
+                                        <label for="cat_ongrid">Onduleurs d'injection On-Grid</label>
+                                    </div>
+                                </div>
+                                <div class="item">
+                                    <img src="assets/images/cle-dongle-wifi-solax-power_i3SYOSooL8RucCjvxIM5_IMAGEE.png" alt="Accessoires">
+                                    <div>
+                                        <input value="accessoires" type="checkbox" id="cat_accessoires" onchange="filterProducts()">
+                                        <label for="cat_accessoires">Accessoires</label>
+                                    </div>
+                                </div>
+                                <div class="item">
+                                    <img src="assets/images/batterie-solaire_totKyfr1jdMZoNTLQ2AY_batterie.webp" alt="Batteries solaires">
+                                    <div>
+                                        <input value="batteries" type="checkbox" id="cat_batteries" onchange="filterProducts()">
+                                        <label for="cat_batteries">Batteries</label>
+                                    </div>
+                                </div>
+                                <div class="item">
+                                    <img src="assets/images/regulateur-solaire_mMFiBMXK67GqejUe7cgp_Régulateur de charge.webp" alt="Régulateurs solaires">
+                                    <div>
+                                        <input value="regulateurs" type="checkbox" id="cat_regulateurs" onchange="filterProducts()">
+                                        <label for="cat_regulateurs">Régulateurs</label>
+                                    </div>
+                                </div>
+                                <div class="item">
+                                    <img src="assets/images/variateur-solaire_0lfyxAtj7BhJun1F4fLj_Variateur solaire.webp" alt="Variateurs solaires">
+                                    <div>
+                                        <input value="variateurs" type="checkbox" id="cat_variateurs" onchange="filterProducts()">
+                                        <label for="cat_variateurs">Variateurs</label>
+                                    </div>
+                                </div>
+                                <div class="item">
+                                    <img src="assets/images/pompage_QMjriX6DQqOqTCEAe44L_Pompe.webp" alt="Pompage solaire">
+                                    <div>
+                                        <input value="pompage" type="checkbox" id="cat_pompage" onchange="filterProducts()">
+                                        <label for="cat_pompage">Pompage solaire</label>
+                                    </div>
+                                </div>
+                                <div class="item">
+                                    <img src="assets/images/eclairage-exterieur_Mulx7KauXwRvzKfL1IKZ_Éclairage solaire.webp" alt="Éclairage solaire">
+                                    <div>
+                                        <input value="eclairage" type="checkbox" id="cat_eclairage" onchange="filterProducts()">
+                                        <label for="cat_eclairage">Éclairage solaire</label>
+                                    </div>
+                                </div>
+                                <div class="item">
+                                    <img src="assets/images/coffret_fINPuT1klJvdCsZpC85c_Coffret.webp" alt="Coffrets solaires">
+                                    <div>
+                                        <input value="coffrets" type="checkbox" id="cat_coffrets" onchange="filterProducts()">
+                                        <label for="cat_coffrets">Coffrets</label>
+                                    </div>
+                                </div>
+                                <div class="item">
+                                    <img src="assets/images/station-denergie-portable_hGdAAGKQAaP9EQKhIwWZ_Station d'energie.webp" alt="Stations d'énergie">
+                                    <div>
+                                        <input value="stations" type="checkbox" id="cat_stations" onchange="filterProducts()">
+                                        <label for="cat_stations">Stations d'énergie</label>
+                                    </div>
+                                </div>
+                                <div class="item">
+                                    <img src="assets/images/camera-solaire_2ztigI0H3r8N1q8s0ccV_camera solaire.webp" alt="Caméras solaires">
+                                    <div>
+                                        <input value="cameras" type="checkbox" id="cat_cameras" onchange="filterProducts()">
+                                        <label for="cat_cameras">Caméras solaires</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="box brand">
+                            <h3>Par Marques</h3>
+                            <div class="brands">
+                                <div class="item">
+                                    <input value="jinko" type="checkbox" id="brand_jinko" onchange="filterProducts()">
+                                    <label for="brand_jinko">Jinko Solar</label>
+                                </div>
+                                <div class="item">
+                                    <input value="trina" type="checkbox" id="brand_trina" onchange="filterProducts()">
+                                    <label for="brand_trina">Trina Solar</label>
+                                </div>
+                                <div class="item">
+                                    <input value="canadian" type="checkbox" id="brand_canadian" onchange="filterProducts()">
+                                    <label for="brand_canadian">Canadian Solar</label>
+                                </div>
+                                <div class="item">
+                                    <input value="ja" type="checkbox" id="brand_ja" onchange="filterProducts()">
+                                    <label for="brand_ja">JA Solar</label>
+                                </div>
+                                <div class="item">
+                                    <input value="must" type="checkbox" id="brand_must" onchange="filterProducts()">
+                                    <label for="brand_must">MUST</label>
+                                </div>
+                                <div class="item">
+                                    <input value="sungrow" type="checkbox" id="brand_sungrow" onchange="filterProducts()">
+                                    <label for="brand_sungrow">Sungrow</label>
+                                </div>
+                                <div class="item">
+                                    <input value="deye" type="checkbox" id="brand_deye" onchange="filterProducts()">
+                                    <label for="brand_deye">Deye</label>
+                                </div>
+                                <div class="item">
+                                    <input value="huawei" type="checkbox" id="brand_huawei" onchange="filterProducts()">
+                                    <label for="brand_huawei">Huawei</label>
+                                </div>
+                                <div class="item">
+                                    <input value="invt" type="checkbox" id="brand_invt" onchange="filterProducts()">
+                                    <label for="brand_invt">INVT</label>
+                                </div>
+                                <div class="item">
+                                    <input value="solax" type="checkbox" id="brand_solax" onchange="filterProducts()">
+                                    <label for="brand_solax">Solax</label>
+                                </div>
+                                <div class="item">
+                                    <input value="dyness" type="checkbox" id="brand_dyness" onchange="filterProducts()">
+                                    <label for="brand_dyness">Dyness</label>
+                                </div>
+                                <div class="item">
+                                    <input value="elitec" type="checkbox" id="brand_elitec" onchange="filterProducts()">
+                                    <label for="brand_elitec">Elitec</label>
+                                </div>
+                                <div class="item">
+                                    <input value="outdo" type="checkbox" id="brand_outdo" onchange="filterProducts()">
+                                    <label for="brand_outdo">OUTDO</label>
+                                </div>
+                                <div class="item">
+                                    <input value="bluetti" type="checkbox" id="brand_bluetti" onchange="filterProducts()">
+                                    <label for="brand_bluetti">Bluetti</label>
+                                </div>
+                                <div class="item">
+                                    <input value="brusol" type="checkbox" id="brand_brusol" onchange="filterProducts()">
+                                    <label for="brand_brusol">Brusol</label>
+                                </div>
+                                <div class="item">
+                                    <input value="ultracell" type="checkbox" id="brand_ultracell" onchange="filterProducts()">
+                                    <label for="brand_ultracell">Ultracell</label>
+                                </div>
+                                <div class="item">
+                                    <input value="bluecarbon" type="checkbox" id="brand_bluecarbon" onchange="filterProducts()">
+                                    <label for="brand_bluecarbon">Blue Carbon</label>
+                                </div>
+                                <div class="item">
+                                    <input value="veichi" type="checkbox" id="brand_veichi" onchange="filterProducts()">
+                                    <label for="brand_veichi">Veichi</label>
+                                </div>
+                                <div class="item">
+                                    <input value="generic" type="checkbox" id="brand_generic" onchange="filterProducts()">
+                                    <label for="brand_generic">Autres</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+
+                <div>
+                    <div class="heading__primary">
+                        <h2>Grille unifiee des produits VALOXY</h2>
+                    </div>
+
+<div class="products-grid" id="products-list">
+    <div class="product-item shine" data-brand="ja" data-category="panneaux">
+        <div class="top">
+            <img src="assets/images/panneau-solaire-ja-solar_Vsqotyy1Zyi7LE639gmr_GK.png" alt="JA Solar">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>JA Solar High Performance</h3>
+            <div class="price"><h4>1 200 MAD</h4></div>
+            <div class="product-meta">Panneau JA Solar premium</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="jinko" data-category="panneaux">
+        <div class="top">
+            <div class="discount">-10%</div>
+            <img src="assets/images/panneau-solaire-jinko-555w-tiger-neo-n-type_0KnNpggVw0tRjA9ArNHx_jinko 555 (1).png" alt="Jinko 555W">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Jinko Tiger Neo 555W</h3>
+            <div class="price"><h4>1 350 MAD</h4></div>
+            <div class="product-meta">N-Type haute efficacité</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="jinko" data-category="panneaux">
+        <div class="top">
+            <img src="assets/images/panneau-solaire-jinko-595w-tiger-neo-n-type-72hl4-v_weSbknvSEzTvpG0jalAx_Jinko 690 (1).png" alt="Jinko 595W">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Jinko Tiger Neo 595W</h3>
+            <div class="price"><h4>1 450 MAD</h4></div>
+            <div class="product-meta">72HL4-V Bifacial</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="jinko" data-category="panneaux">
+        <div class="top">
+            <img src="assets/images/panneau-solaire-jinko-solar-530-550-watt-tiger-pro-72hc-p-type_nLGKyXmUWFRlcV50LzV5_jinko 591 (1).png" alt="Jinko Tiger Pro">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Jinko Tiger Pro 550W</h3>
+            <div class="price"><h4>1 380 MAD</h4></div>
+            <div class="product-meta">72HC P-Type</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="jinko" data-category="panneaux">
+        <div class="top">
+            <img src="assets/images/panneau-solaire-jinko-solar-570-590-watt-tiger-neo-n-type-72hl4-v_bzm2T9x8jGu4gARPzUmf_e.png" alt="Jinko 570-590W">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Jinko Tiger Neo 580W</h3>
+            <div class="price"><h4>1 420 MAD</h4></div>
+            <div class="product-meta">N-Type 72HL4-V</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="jinko" data-category="panneaux">
+        <div class="top">
+            <img src="assets/images/panneau-solaire-jinko-solar-590-watt_TfUF8XJAO7OluMMTAXV3_jinko 593.png" alt="Jinko 590W">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Jinko Solar 590W</h3>
+            <div class="price"><h4>1 430 MAD</h4></div>
+            <div class="product-meta">Monofaciale premium</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="generic" data-category="panneaux">
+        <div class="top">
+            <img src="assets/images/panneau-solaire-rigide-100w_R7xS0XS7HukR2PJoBWAo_IMAGE1 (13) (1).png.png" alt="Rigide 100W">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Panneau Rigide 100W</h3>
+            <div class="price"><h4>650 MAD</h4></div>
+            <div class="product-meta">Solution économique</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="generic" data-category="panneaux">
+        <div class="top">
+            <img src="assets/images/panneau-solaire-rigide-400w_sFyCEbK8k3iWd3ZEOQ47_IMAGE1 (14).png.png" alt="Rigide 400W">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Panneau Rigide 400W</h3>
+            <div class="price"><h4>1 050 MAD</h4></div>
+            <div class="product-meta">Puissance standard</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="trina" data-category="panneaux">
+        <div class="top">
+            <img src="assets/images/panneau-solaire-trina-solar_8AvPtHoNrkpDDRz9Lfii_DD (2).png" alt="Trina Solar">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Trina Solar Vertex Series</h3>
+            <div class="price"><h4>1 320 MAD</h4></div>
+            <div class="product-meta">Rendement supérieur</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="jinko" data-category="panneaux">
+        <div class="top">
+            <img src="assets/images/panneaux-solaire-540w-jinko-solar-tiger-pro-p-type-bifacial_jUyjK4AuuAJa283BRHdY_jinko 540.png.png" alt="Jinko 540W Bifacial">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Jinko Tiger Pro 540W Bifacial</h3>
+            <div class="price"><h4>1 280 MAD</h4></div>
+            <div class="product-meta">P-Type Bifacial</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="jinko" data-category="panneaux">
+        <div class="top">
+            <img src="assets/images/panneaux-solaire-575-watts-jinko-solar-tiger-pro-p-type-bifacial_tI4N8poVwwKBm5szMeNh_Jinko 592 (1).png.png" alt="Jinko 575W">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Jinko Tiger Pro 575W</h3>
+            <div class="price"><h4>1 380 MAD</h4></div>
+            <div class="product-meta">P-Type haute puissance</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="canadian" data-category="panneaux">
+        <div class="top">
+            <div class="discount">-12%</div>
+            <img src="assets/images/panneaux-solaire-585-w-canadian-solar-n-type-topcon-technology_HRdUU2zr9H8wE2v0kXR4_CCC SO (2).png" alt="Canadian 585W TOPCon">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Canadian TOPCon 585W</h3>
+            <div class="price"><h4>1 400 MAD</h4></div>
+            <div class="product-meta">N-Type Technology</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="jinko" data-category="panneaux">
+        <div class="top">
+            <img src="assets/images/panneaux-solaire-585-watts-jinko-solar-tiger-neo-n-type-72hl4-bdv_JszImQ3hdixv0aXNclU9_Jinko 685 (1).png.png" alt="Jinko 585W">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Jinko Tiger Neo 585W</h3>
+            <div class="price"><h4>1 420 MAD</h4></div>
+            <div class="product-meta">72HL4-BDV N-Type</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="canadian" data-category="panneaux">
+        <div class="top">
+            <img src="assets/images/panneaux-solaire-695-watts-canadian-solar-neo-n-type-bifacial_B54fNHFSLmoxu1ooFmCh_CCC SO-1.png" alt="Canadian 695W">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Canadian Neo Bifacial 695W</h3>
+            <div class="price"><h4>1 650 MAD</h4></div>
+            <div class="product-meta">N-Type Bifacial</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="canadian" data-category="panneaux">
+        <div class="top">
+            <img src="assets/images/panneaux-solaire-canadien-solar_GxmqrzTX1rqirKKXPhLm_IMAGE1 (32).png" alt="Canadian Solar">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Canadian Solar Standard</h3>
+            <div class="price"><h4>1 150 MAD</h4></div>
+            <div class="product-meta">Fiabilité reconnue</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="must" data-category="onduleurs">
+        <div class="top">
+            <img src="assets/images/onduleur-hybride-must-pro-52kva_pao0vxn9lxx7sZjB1Po9_GGHJ.png.png" alt="Onduleur hybride Must Pro 5.2KVA">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Onduleur Hybride MUST Pro 5.2KVA</h3>
+            <div class="price"><h4>4 900 MAD</h4></div>
+            <div class="product-meta">Onduleur hybride résidentiel haut rendement</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="must" data-category="onduleurs">
+        <div class="top">
+            <img src="assets/images/onduleur-hybride-must-vhm-3-5kva_Cuit4LXH2ByUX606OK78_IMAGE1-2 (32).png" alt="Onduleur hybride Must VHM 3.5KVA">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Onduleur Hybride MUST VHM 3.5KVA</h3>
+            <div class="price"><h4>4 300 MAD</h4></div>
+            <div class="product-meta">Format mural compact pour maison et villa</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="must" data-category="onduleurs">
+        <div class="top">
+            <img src="assets/images/onduleur-hybride-must-vpm-1-2-3-5kw_Pqcfff6fO8PUSbniakLG_PO.png" alt="Onduleur hybride Must VPM">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Onduleur Hybride MUST VPM</h3>
+            <div class="price"><h4>4 100 MAD</h4></div>
+            <div class="product-meta">Version polyvalente 1 à 3.5KW</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="must" data-category="onduleurs">
+        <div class="top">
+            <img src="assets/images/onduleur-hybride-must-12-24kva_mxAYQr2WVM2A37rDhy4W_IMMAG.png" alt="Onduleur hybride Must 12 24KVA">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Onduleur Hybride MUST 12-24KVA</h3>
+            <div class="price"><h4>8 900 MAD</h4></div>
+            <div class="product-meta">Grande capacité pour besoin professionnel</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="must" data-category="onduleurs">
+        <div class="top">
+            <img src="assets/images/onduleur-hybride-must-pv1800-prem-series-55kw_R1rZCntiPiXxYj7re8df_jinko 593.png" alt="Onduleur hybride Must PV1800 Prem">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Onduleur Hybride MUST PV1800 Prem</h3>
+            <div class="price"><h4>5 500 MAD</h4></div>
+            <div class="product-meta">Série premium 5.5KW avec contrôle avancé</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="must" data-category="onduleurs">
+        <div class="top">
+            <img src="assets/images/onduleur-must-power-pure-sinus_VoStc9ugpjoazkYk2n5B_IMAGE1 (35).png" alt="Onduleur Must Power Pure Sinus">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Onduleur MUST Power Pure Sinus</h3>
+            <div class="price"><h4>3 800 MAD</h4></div>
+            <div class="product-meta">Conversion stable pour installation solaire</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="sungrow" data-category="onduleurs">
+        <div class="top">
+            <img src="assets/images/onduleur-sungrow-hybride-avec-batterie-lithium_WLlhKNOsf6uAg4Bsbt9X_VV.png" alt="Onduleur Sungrow hybride avec batterie lithium">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Sungrow Hybride Avec Batterie Lithium</h3>
+            <div class="price"><h4>9 500 MAD</h4></div>
+            <div class="product-meta">Solution hybride complète avec stockage</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="deye" data-category="onduleurs">
+        <div class="top">
+            <img src="assets/images/new-products/deye-sun-12k-sg04lp3.webp" alt="Onduleur hybride Deye SUN 12K SG04LP3">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Deye SUN 12K SG04LP3 Triphasé</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Onduleur hybride triphasé 12KW pour villas, ateliers et installations professionnelles</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="deye" data-category="onduleurs">
+        <div class="top">
+            <img src="assets/images/new-products/deye-sun-3-6k-sg03lp1.webp" alt="Onduleur hybride Deye SUN 3.6K SG03LP1 EU">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Deye SUN 3.6K SG03LP1 EU</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Modèle monophasé 3.6KW on/off-grid pour installation résidentielle et secours énergétique</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="deye" data-category="onduleurs">
+        <div class="top">
+            <img src="assets/images/new-products/deye-20k.webp" alt="Onduleur hybride Deye 20K">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Deye 20K Hybride</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Onduleur hybride haute puissance pour besoin solaire avancé et stockage intelligent</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="must" data-category="onduleurs">
+        <div class="top">
+            <img src="assets/images/new-products/must-pv18-vpm.webp" alt="Onduleur hybride MUST PV18 VPM 2-3K">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>MUST PV18 VPM 2-3K</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Version compacte 2 à 3KW pour maison, bureau et secours énergétique</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="must" data-category="onduleurs">
+        <div class="top">
+            <img src="assets/images/new-products/must-ph1800-plus.webp" alt="Onduleur hybride MUST PH1800 Plus">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>MUST PH1800 Plus</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Série 1KW à 5KW pour systèmes hybrides résidentiels et petits sites autonomes</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="solax" data-category="onduleurs">
+        <div class="top">
+            <img src="assets/images/new-products/solax-x1-lite-lv.webp" alt="Onduleur Solax X1 Lite LV">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Solax X1 Lite LV</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Onduleur Solax basse tension pour stockage résidentiel compact et supervision moderne</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="solax" data-category="ongrid">
+        <div class="top">
+            <img src="assets/images/onduleur-on-grid-solax-x1-3k-5k-monophase_QZ8I7BDULwMUBJ32nkWG_IMAGE1 (37).png" alt="Onduleur On-Grid Solax X1 3K-5K Monophase">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Onduleur On-Grid Solax X1 3K-5K Monophasé</h3>
+            <div class="price"><h4>5 200 MAD</h4></div>
+            <div class="product-meta">Onduleur d'injection réseau monophasé pour maison et petit commerce</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="sungrow" data-category="ongrid">
+        <div class="top">
+            <img src="assets/images/onduleur-injection-sunrgow-on-grid_81xq7Ou652CjCiAEHsEu_IMAGE1-3 (28).png" alt="Onduleur d'injection Sungrow On-Grid">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Onduleur d'Injection Sungrow On-Grid</h3>
+            <div class="price"><h4>6 400 MAD</h4></div>
+            <div class="product-meta">Solution On-Grid performante pour injection réseau et haut rendement</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="solax" data-category="ongrid">
+        <div class="top">
+            <img src="assets/images/onduleur-injection-on-grid-solax-x3-triphase-5kw-8kw-10kw-15kw_39VbEm8P8A1PZEir5cEB_IMAGE1-2 (34).png" alt="Onduleur d'injection On-Grid Solax X3 triphasé">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Onduleur d'Injection Solax X3 Triphasé</h3>
+            <div class="price"><h4>8 700 MAD</h4></div>
+            <div class="product-meta">Version 5KW à 15KW pour projets triphasés résidentiels et professionnels</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="invt" data-category="ongrid">
+        <div class="top">
+            <img src="assets/images/onduleur-injection-invt-on-grid_uX626R5peppkYpfQOsna_IMAGE1 (39).png" alt="Onduleur d'injection INVT On-Grid">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Onduleur d'Injection INVT On-Grid</h3>
+            <div class="price"><h4>6 100 MAD</h4></div>
+            <div class="product-meta">Onduleur réseau fiable pour production solaire raccordée au réseau</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="must" data-category="ongrid">
+        <div class="top">
+            <img src="assets/images/onduleur-dinjection-triphase-must-on-grid_7U8oevJswJ4j1MXORv3S_IMAGE1-1 (41).png" alt="Onduleur d'injection triphasé MUST On-Grid">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Onduleur d'Injection MUST Triphasé On-Grid</h3>
+            <div class="price"><h4>7 900 MAD</h4></div>
+            <div class="product-meta">Version triphasée adaptée aux besoins de forte puissance</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="must" data-category="ongrid">
+        <div class="top">
+            <img src="assets/images/onduleur-dinjection-monophase-must-on-grid_WU9hc33UXxDOKsklrGGs_IMAGE1-1 (37).png" alt="Onduleur d'injection monophasé MUST On-Grid">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Onduleur d'Injection MUST Monophasé On-Grid</h3>
+            <div class="price"><h4>5 600 MAD</h4></div>
+            <div class="product-meta">Modèle monophasé compact pour maison, villa et petite installation</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="solax" data-category="accessoires">
+        <div class="top">
+            <img src="assets/images/cle-dongle-wifi-solax-power_i3SYOSooL8RucCjvxIM5_IMAGEE.png" alt="Clé dongle WiFi Solax Power">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Clé Dongle WiFi Solax Power</h3>
+            <div class="price"><h4>650 MAD</h4></div>
+            <div class="product-meta">Accessoire de supervision et connexion à distance</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="generic" data-category="batteries">
+        <div class="top">
+            <img src="assets/images/batterie-solaire_totKyfr1jdMZoNTLQ2AY_batterie.webp" alt="Batterie solaire">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Batterie Solaire</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Stockage d'énergie pour améliorer l'autonomie de votre installation solaire</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="generic" data-category="regulateurs">
+        <div class="top">
+            <img src="assets/images/regulateur-solaire_mMFiBMXK67GqejUe7cgp_Régulateur de charge.webp" alt="Régulateur de charge solaire">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Régulateur de Charge Solaire</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Protection et gestion de charge pour panneaux solaires et batteries</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="generic" data-category="variateurs">
+        <div class="top">
+            <img src="assets/images/variateur-solaire_0lfyxAtj7BhJun1F4fLj_Variateur solaire.webp" alt="Variateur solaire">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Variateur Solaire</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Pilotage de pompes et moteurs avec alimentation solaire optimisée</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="generic" data-category="pompage">
+        <div class="top">
+            <img src="assets/images/pompage_QMjriX6DQqOqTCEAe44L_Pompe.webp" alt="Pompage solaire">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Pompage Solaire</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Solution adaptée aux puits, exploitations agricoles et irrigation solaire</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="generic" data-category="eclairage">
+        <div class="top">
+            <img src="assets/images/eclairage-exterieur_Mulx7KauXwRvzKfL1IKZ_Éclairage solaire.webp" alt="Éclairage solaire">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Éclairage Solaire Extérieur</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Éclairage autonome pour jardins, chantiers, parkings et zones isolées</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="generic" data-category="coffrets">
+        <div class="top">
+            <img src="assets/images/coffret_fINPuT1klJvdCsZpC85c_Coffret.webp" alt="Coffret solaire">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Coffret Solaire</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Protection électrique pour installations photovoltaïques résidentielles et professionnelles</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="brusol" data-category="batteries">
+        <div class="top">
+            <img src="assets/images/batterie-brusol-gel-12v_IS6pjeY7TDTzfRymLbqm_LL.webp.png" alt="Batterie Brusol GEL 12V">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Batterie Brusol GEL 12V</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Stockage solaire robuste pour installations résidentielles et petits projets</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="ultracell" data-category="batteries">
+        <div class="top">
+            <img src="assets/images/batterie-solaire-ultracell-gel-12v_nMTzRiqNSG6m7Wi1xnpl_IMAGE1 (48).webp.png" alt="Batterie solaire Ultracell GEL 12V">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Batterie Ultracell GEL 12V</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Batterie GEL sélectionnée pour autonomie solaire et usage quotidien</div>
+        </div>
+    </div>
+
+
+    <div class="product-item shine" data-brand="bluetti" data-category="stations">
+        <div class="top">
+            <img src="assets/images/bluetti-ac200max-2200-w-stations-electriques_Z2XbEvz7uJOxQTUzrQyH_B O 13.webp.png" alt="Bluetti AC200MAX 2200W">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Bluetti AC200MAX 2200W</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Station électrique haute capacité pour autonomie et secours</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="bluetti" data-category="stations">
+        <div class="top">
+            <img src="assets/images/bluetti-eb55-700-w-stations-electriques_H5MGMv30EQdGB4s4WeAf_B O 4.webp.png" alt="Bluetti EB55 700W">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Bluetti EB55 700W</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Station portable pratique pour sorties, bureaux et coupures électriques</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="generic" data-category="pompage">
+        <div class="top">
+            <img src="assets/images/pompe-dc-avec-controleur-750w-hd-3sc38-95-72-750_yCcncxFpKDzdhZ9fHVSB_jinko 593.webp.png" alt="Pompe DC avec contrôleur 750W">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Pompe DC Avec Contrôleur 750W</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Solution de pompage solaire pour puits et irrigation légère</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="generic" data-category="pompage">
+        <div class="top">
+            <img src="assets/images/pompe-dc-avec-controleur-1500w_g39DTunpf05vRJv5jo3B_jinko 593-3.webp.png" alt="Pompe DC avec contrôleur 1500W">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Pompe DC Avec Contrôleur 1500W</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Pompage solaire plus puissant pour exploitation agricole et réservoirs</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="generic" data-category="pompage">
+        <div class="top">
+            <img src="assets/images/pompe-dc-ac-avec-controleur-2200w_VmWOlGC7649bGPrCO7bW_jinko 593-4.webp.png" alt="Pompe DC AC avec contrôleur 2200W">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Pompe DC/AC Avec Contrôleur 2200W</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Pompe solaire polyvalente pour débit plus élevé et usage intensif</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="bluecarbon" data-category="eclairage">
+        <div class="top">
+            <img src="assets/images/projecteur-solaire-blue-carbon-ld-200w_Eo1vjzNubaRIEhLyIEG2_Projecteur solaire BLUE CARBON 200W (2).webp.png" alt="Projecteur solaire Blue Carbon 200W">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Projecteur Solaire Blue Carbon 200W</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Éclairage solaire puissant pour extérieur, parking et chantier</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="bluecarbon" data-category="eclairage">
+        <div class="top">
+            <img src="assets/images/projecteur-solaire-blue-carbon-ld-500w_CxnG3llYO5fZkgs5p8k8_Projecteur solaire BLUE CARBON 300W (29).webp.png" alt="Projecteur solaire Blue Carbon 500W">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Projecteur Solaire Blue Carbon 500W</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Projecteur autonome haute puissance pour grandes zones extérieures</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="generic" data-category="eclairage">
+        <div class="top">
+            <img src="assets/images/lampadaire-solaire-diamant_MMgJiiip5YTERU5G65jt_IMAGE1-1 (42).webp.png" alt="Lampadaire solaire diamant">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Lampadaire Solaire Diamant</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Lampadaire autonome pour rues, jardins et sites isolés</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="generic" data-category="eclairage">
+        <div class="top">
+            <img src="assets/images/luminaire-solaire-jd_L2L1HiIFCJskok0NwZEk_IMAGE1-1 (44).webp.png" alt="Luminaire solaire JD">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Luminaire Solaire JD</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Luminaire solaire compact pour éclairage économique et autonome</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="generic" data-category="cameras">
+        <div class="top">
+            <img src="assets/images/camera-solaire-double-speed-dome-360_ASHXQZPaMQaYo9YPQm9b_IMAGE1-1 (58).webp.png" alt="Caméra solaire double speed dome 360">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Caméra Solaire Double Speed Dome 360</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Caméra autonome solaire pour surveillance extérieure et sites isolés</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="generic" data-category="regulateurs">
+        <div class="top">
+            <img src="assets/images/regulateur-solaire-40a-60a-12-24v_ulXFzRix5f3CH8NRfpZk_IMAGE1-1 (47).webp.png" alt="Régulateur solaire 40A 60A">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Régulateur Solaire 40A/60A 12-24V</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Régulateur de charge pour petites et moyennes installations solaires</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="generic" data-category="regulateurs">
+        <div class="top">
+            <img src="assets/images/regulateur-solaire-mppt_OH2xTmBrCSFW2FumO6Rj_IMAGE1 (45).webp.png" alt="Régulateur solaire MPPT">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Régulateur Solaire MPPT</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Optimisation de charge pour panneaux solaires et batteries</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="veichi" data-category="variateurs">
+        <div class="top">
+            <img src="assets/images/variateur-veichi-si23_ie3n7YbyaMVqOytSYxuu_IMAGE1-3 (36).webp.png" alt="Variateur Veichi SI23">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Variateur Veichi SI23</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Variateur solaire pour pompage et moteurs avec contrôle fiable</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="invt" data-category="variateurs">
+        <div class="top">
+            <img src="assets/images/variateur-invt-pour-controleur-de-pompe-solaire-nouveau-modele_OWVhCn4DpibLcaYFekaZ_jinko 593.png" alt="Variateur INVT pour pompe solaire">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Variateur INVT Pour Pompe Solaire</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Contrôleur de pompe solaire pour applications agricoles et professionnelles</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="generic" data-category="coffrets">
+        <div class="top">
+            <img src="assets/images/coffret-metallique-prefabrique-avec-platine_SxNWsdle5uJdSP32WcUi_IMAGE1-1 (63).webp.png" alt="Coffret métallique préfabriqué avec platine">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Coffret Métallique Préfabriqué Avec Platine</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Coffret de protection et montage pour installation électrique solaire</div>
+        </div>
+    </div>
+
+    <div class="product-item shine" data-brand="generic" data-category="accessoires">
+        <div class="top">
+            <img src="assets/images/paire-de-connecteurs-mc4-pour-cable-en-4mm2-a-6mm2_i6zK073XE2qJfiBTQycP_IMAGE1-2 (47).webp.png" alt="Paire de connecteurs MC4">
+            <div class="float--actions">
+                <a href="#" class="btn--height-40-40"><i class="ri-search-line"></i></a>
+                <a href="#" class="btn--height-40-40 add-to-cart"><i class="ri-shopping-cart-2-line"></i></a>
+            </div>
+        </div>
+        <div class="content">
+            <h3>Paire de Connecteurs MC4 4mm2-6mm2</h3>
+            <div class="price"><h4>Prix sur demande</h4></div>
+            <div class="product-meta">Connecteurs MC4 pour câblage solaire fiable et rapide</div>
+        </div>
+    </div>
+
+</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="assets/new-photos.js"></script>
+    <script src="assets/script.js"></script>
+</body>
+</html>
